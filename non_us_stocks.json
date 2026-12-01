@@ -64114,5 +64114,53 @@
     "name": "FinEx Metals Ltd",
     "country": "CA",
     "added_date": "2026-11-28 05:11:54"
+  },
+  "LTXRF": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Labrador Resources Inc",
+    "country": "CA",
+    "added_date": "2026-12-01 10:00:11"
+  },
+  "BFAAF": {
+    "exchange": "NASDAQ OMX NORDIC",
+    "name": "Bufab AB (publ)",
+    "country": "SE",
+    "added_date": "2026-12-01 10:00:12"
+  },
+  "YMDLF": {
+    "exchange": "SINGAPORE EXCHANGE",
+    "name": "Yangzijiang Maritime Development Pte Ltd",
+    "country": "SG",
+    "added_date": "2026-12-01 10:00:21"
+  },
+  "VZTCF": {
+    "exchange": "AQUIS",
+    "name": "Vaultz Capital PLC",
+    "country": "GB",
+    "added_date": "2026-12-01 10:00:21"
+  },
+  "ALZIF": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Alzai Health Corp",
+    "country": "CA",
+    "added_date": "2026-12-01 10:30:27"
+  },
+  "CPTKF": {
+    "exchange": "OSLO BORS ASA",
+    "name": "Capital Tankers Corp",
+    "country": "GR",
+    "added_date": "2026-12-01 10:39:39"
+  },
+  "BIFRF": {
+    "exchange": "XETRA",
+    "name": "Biofrontera AG",
+    "country": "DE",
+    "added_date": "2026-12-01 11:04:51"
+  },
+  "DFUKF": {
+    "exchange": "LONDON STOCK EXCHANGE",
+    "name": "DeFi Development Corporation UK PLC",
+    "country": "GB",
+    "added_date": "2026-12-01 11:31:38"
   }
 }
