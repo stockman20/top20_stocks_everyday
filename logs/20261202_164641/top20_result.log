@@ -1,0 +1,138 @@
+
+=== 涨幅榜前20名股票 ===
+ 股票代码                 公司名称                 市值(亿)               板块                     昨天收盘             今天收盘       涨跌幅(%)
+ EZGO                EZGO Technologies Ltd  0.02                    Automobiles  2026-12-01 1.24  2026-12-02 4.17 236.29
+ VGAS              Verde Clean Fuels, Inc.  0.45                         Energy   2026-12-01 1.0  2026-12-02 3.06 206.31
+ BYAH Park Ha Biological Technology Co Ltd  0.05                         Retail   2026-12-01 1.2  2026-12-02 2.13  77.50
+GETYQ            Getty Images Holdings Inc  0.08                          Media   2026-12-01 0.0   2026-12-02 0.0  75.00
+ HEPA           Hepion Pharmaceuticals Inc  0.15                Pharmaceuticals  2026-12-01 0.09  2026-12-02 0.14  64.94
+ OXBR             Oxbridge Re Holdings Ltd  0.04                      Insurance  2026-12-01 0.38  2026-12-02 0.61  59.84
+  JEM              707 Cayman Holdings Ltd  0.16                   Distributors 2026-12-01 14.03 2026-12-02 21.93  56.29
+ NOTE              FiscalNote Holdings Inc  0.00          Professional Services   2026-12-01 0.0   2026-12-02 0.0  45.00
+  ZNB                   Zeta Network Group  0.02  Diversified Consumer Services  2026-12-01 0.22  2026-12-02 0.31  40.91
+  GNS                     Genius Group Ltd  0.11  Diversified Consumer Services   2026-12-01 0.5   2026-12-02 0.7  39.60
+ ASPI                    ASP Isotopes Inc.  3.11                      Chemicals   2026-12-01 1.6  2026-12-02 2.21  38.44
+ NTRP                         Nexttrip Inc  0.14                     Technology  2026-12-01 0.86  2026-12-02 1.14  32.56
+ STEM                           Stem, Inc.  0.16           Electrical Equipment  2026-12-01 1.37  2026-12-02 1.81  32.12
+  ZEO                     Zeo Energy Corp.  0.16           Electrical Equipment  2026-12-01 0.23  2026-12-02 0.31  31.49
+ CIRC                    Circle8 Group Inc  0.54 Life Sciences Tools & Services  2026-12-01 0.35  2026-12-02 0.45  29.69
+ TDIC                        Dreamland Ltd  0.11                          Media   2026-12-01 1.8  2026-12-02 2.33  29.17
+ MAAS                            Maase Inc 44.64                      Insurance 2026-12-01 10.12 2026-12-02 12.87  27.13
+ BSIN               Big Sky Industrial Inc  0.72                         Energy  2026-12-01 1.05  2026-12-02 1.33  26.67
+ EDBL                 Edible Garden AG Inc  0.01                  Food Products  2026-12-01 1.88  2026-12-02 2.33  23.47
+ PAVM                           PAVmed Inc  0.11                    Health Care   2026-12-01 1.4  2026-12-02 1.71  22.14
+
+=== 市值超过20亿的涨幅榜前20名股票 ===
+ 股票代码               公司名称               市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ MAAS                        Maase Inc  44.64                      Insurance  2026-12-01 10.12  2026-12-02 12.87 27.13 
+ SMMT         Summit Therapeutics Inc. 207.54                  Biotechnology  2026-12-01 23.48  2026-12-02 26.98 14.91 
+ LFTO               Liftoff Mobile Inc  45.38                          Media  2026-12-01 23.97  2026-12-02 26.58 10.91 
+ USAR             USA Rare Earth, Inc.  36.08                Metals & Mining   2026-12-01 7.29   2026-12-02 8.06 10.49 
+  BOX                          Box Inc  67.53                     Technology  2026-12-01 45.67   2026-12-02 50.1  9.70 
+ PBLS          Parabilis Medicines Inc  48.24                  Biotechnology  2026-12-01 36.71  2026-12-02 40.23  9.59 
+ GTLB                      GitLab Inc.  86.23                     Technology  2026-12-01 47.57   2026-12-02 52.0  9.31 
+  DCI          Donaldson Company, Inc. 106.69                      Machinery  2026-12-01 85.51  2026-12-02 92.61  8.30 
+THLEF                        Thales SA 492.63            Aerospace & Defense 2026-12-01 249.57  2026-12-02 270.0  8.19 
+CODGF     Compagnie de Saint Gobain SA 359.99                       Building   2026-12-01 76.9   2026-12-02 83.2  8.19 
+ CDNA                     CareDx, Inc.  44.06                  Biotechnology  2026-12-01 79.05  2026-12-02 85.52  8.18 
+   AD Array Digital Infrastructure Inc  26.33              Telecommunication  2026-12-01 28.13  2026-12-02 30.43  8.18 
+  TXG               10x Genomics, Inc.  78.54 Life Sciences Tools & Services  2026-12-01 56.72   2026-12-02 61.3  8.07 
+ ALMR           Alamar Biosciences Inc  21.90 Life Sciences Tools & Services  2026-12-01 30.47  2026-12-02 32.85  7.81 
+ CACI           CACI International Inc 148.65          Professional Services 2026-12-01 630.48 2026-12-02 676.22  7.26 
+ CLMT                    Calumet, Inc.  27.49                         Energy  2026-12-01 29.09  2026-12-02 31.09  6.88 
+  TDS Telephone and Data Systems, Inc.  35.24              Telecommunication  2026-12-01 30.96  2026-12-02 33.05  6.75 
+  NEO                NeoGenomics, Inc.  22.77                    Health Care  2026-12-01 17.23  2026-12-02 18.36  6.59 
+ JMKE           Jersey Mike's Subs Inc  59.48  Hotels, Restaurants & Leisure  2026-12-01 17.85   2026-12-02 19.0  6.47 
+  VFS                 VinFast Auto Ltd  76.50                    Automobiles   2026-12-01 2.78   2026-12-02 2.95  6.12 
+
+=== 市值超过50亿的涨幅榜前20名股票 ===
+ 股票代码                      公司名称                       市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ SMMT                       Summit Therapeutics Inc.  207.54                  Biotechnology  2026-12-01 23.48  2026-12-02 26.98 14.91 
+  BOX                                        Box Inc   67.53                     Technology  2026-12-01 45.67   2026-12-02 50.1  9.70 
+ GTLB                                    GitLab Inc.   86.23                     Technology  2026-12-01 47.57   2026-12-02 52.0  9.31 
+  DCI                        Donaldson Company, Inc.  106.69                      Machinery  2026-12-01 85.51  2026-12-02 92.61  8.30 
+THLEF                                      Thales SA  492.63            Aerospace & Defense 2026-12-01 249.57  2026-12-02 270.0  8.19 
+CODGF                   Compagnie de Saint Gobain SA  359.99                       Building   2026-12-01 76.9   2026-12-02 83.2  8.19 
+  TXG                             10x Genomics, Inc.   78.54 Life Sciences Tools & Services  2026-12-01 56.72   2026-12-02 61.3  8.07 
+ CACI                         CACI International Inc  148.65          Professional Services 2026-12-01 630.48 2026-12-02 676.22  7.26 
+ JMKE                         Jersey Mike's Subs Inc   59.48  Hotels, Restaurants & Leisure  2026-12-01 17.85   2026-12-02 19.0  6.47 
+  VFS                               VinFast Auto Ltd   76.50                    Automobiles   2026-12-01 2.78   2026-12-02 2.95  6.12 
+  MSA                                 Msa Safety Inc   72.12 Commercial Services & Supplies 2026-12-01 178.88 2026-12-02 189.01  5.66 
+   GH                          Guardant Health, Inc.  224.00                    Health Care 2026-12-01 160.14 2026-12-02 169.18  5.65 
+ MRNA                                  Moderna, Inc. 1038.08                  Biotechnology 2026-12-01 238.53  2026-12-02 252.0  5.65 
+  RNG                              RingCentral, Inc.   60.97                     Technology   2026-12-01 70.4  2026-12-02 74.35  5.61 
+ TVTX                     Travere Therapeutics, Inc.   53.05                  Biotechnology   2026-12-01 53.9  2026-12-02 56.93  5.61 
+ HNGE                             Hinge Health, Inc.   93.33                    Health Care 2026-12-01 108.39 2026-12-02 114.42  5.56 
+  CRL Charles River Laboratories International, Inc.  172.95 Life Sciences Tools & Services  2026-12-01 344.8 2026-12-02 362.42  5.11 
+  SEI            Solaris Energy Infrastructure, Inc.   58.21                         Energy   2026-12-01 71.0  2026-12-02 74.55  5.00 
+  MTZ                                     MasTec Inc  151.01                   Construction 2026-12-01 181.93 2026-12-02 190.93  4.95 
+ AMRX                    Amneal Pharmaceuticals, Inc   78.22                Pharmaceuticals  2026-12-01 21.76  2026-12-02 22.83  4.94 
+
+=== 市值超过100亿的涨幅榜前20名股票 ===
+ 股票代码                      公司名称                       市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ SMMT                       Summit Therapeutics Inc.  207.54                  Biotechnology  2026-12-01 23.48  2026-12-02 26.98 14.91 
+  DCI                        Donaldson Company, Inc.  106.69                      Machinery  2026-12-01 85.51  2026-12-02 92.61  8.30 
+THLEF                                      Thales SA  492.63            Aerospace & Defense 2026-12-01 249.57  2026-12-02 270.0  8.19 
+CODGF                   Compagnie de Saint Gobain SA  359.99                       Building   2026-12-01 76.9   2026-12-02 83.2  8.19 
+ CACI                         CACI International Inc  148.65          Professional Services 2026-12-01 630.48 2026-12-02 676.22  7.26 
+   GH                          Guardant Health, Inc.  224.00                    Health Care 2026-12-01 160.14 2026-12-02 169.18  5.65 
+ MRNA                                  Moderna, Inc. 1038.08                  Biotechnology 2026-12-01 238.53  2026-12-02 252.0  5.65 
+  CRL Charles River Laboratories International, Inc.  172.95 Life Sciences Tools & Services  2026-12-01 344.8 2026-12-02 362.42  5.11 
+  MTZ                                     MasTec Inc  151.01                   Construction 2026-12-01 181.93 2026-12-02 190.93  4.95 
+ CBRS                           Cerebras Systems Inc  264.83                 Semiconductors 2026-12-01 116.77 2026-12-02 122.39  4.81 
+  ULS                               UL Solutions Inc  153.98          Professional Services  2026-12-01 77.88  2026-12-02 81.39  4.51 
+ PRAX               Praxis Precision Medicines, Inc.  111.94                  Biotechnology 2026-12-01 389.36 2026-12-02 406.21  4.33 
+  HUM                                    Humana Inc.  512.93                    Health Care 2026-12-01 410.64 2026-12-02 428.32  4.30 
+  RKT                           Rocket Companies Inc  448.53             Financial Services  2026-12-01 15.07  2026-12-02 15.72  4.28 
+ MDGL                 Madrigal Pharmaceuticals, Inc.  101.12                  Biotechnology  2026-12-01 425.2 2026-12-02 443.29  4.25 
+ NBIX                   Neurocrine Biosciences, Inc.  175.30                  Biotechnology 2026-12-01 166.96 2026-12-02 174.04  4.24 
+ ILMN                                   Illumina Inc  323.71 Life Sciences Tools & Services 2026-12-01 208.35 2026-12-02 217.15  4.22 
+ CHTR                   Charter Communications, Inc.  196.02                          Media 2026-12-01 146.86 2026-12-02 152.87  4.09 
+  IQV                             IQVIA Holdings Inc  434.26 Life Sciences Tools & Services 2026-12-01 252.39 2026-12-02 262.32  3.93 
+ TGTX                          TG Therapeutics, Inc.  105.92                  Biotechnology  2026-12-01 68.46  2026-12-02 71.12  3.89 
+
+=== 市值超过200亿的涨幅榜前20名股票 ===
+ 股票代码               公司名称                市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ SMMT         Summit Therapeutics Inc.  207.54                  Biotechnology  2026-12-01 23.48  2026-12-02 26.98 14.91 
+THLEF                        Thales SA  492.63            Aerospace & Defense 2026-12-01 249.57  2026-12-02 270.0  8.19 
+CODGF     Compagnie de Saint Gobain SA  359.99                       Building   2026-12-01 76.9   2026-12-02 83.2  8.19 
+   GH            Guardant Health, Inc.  224.00                    Health Care 2026-12-01 160.14 2026-12-02 169.18  5.65 
+ MRNA                    Moderna, Inc. 1038.08                  Biotechnology 2026-12-01 238.53  2026-12-02 252.0  5.65 
+ CBRS             Cerebras Systems Inc  264.83                 Semiconductors 2026-12-01 116.77 2026-12-02 122.39  4.81 
+  HUM                      Humana Inc.  512.93                    Health Care 2026-12-01 410.64 2026-12-02 428.32  4.30 
+  RKT             Rocket Companies Inc  448.53             Financial Services  2026-12-01 15.07  2026-12-02 15.72  4.28 
+ ILMN                     Illumina Inc  323.71 Life Sciences Tools & Services 2026-12-01 208.35 2026-12-02 217.15  4.22 
+  IQV               IQVIA Holdings Inc  434.26 Life Sciences Tools & Services 2026-12-01 252.39 2026-12-02 262.32  3.93 
+ AMGN                        Amgen Inc 2604.90                  Biotechnology 2026-12-01 466.63 2026-12-02 484.65  3.86 
+   SN                 SharkNinja, Inc.  350.08              Consumer products 2026-12-01 240.42  2026-12-02 249.1  3.61 
+  GPN              Global Payments Inc  255.14             Financial Services  2026-12-01 93.53  2026-12-02 96.79  3.49 
+ DASH                   Doordash, Inc.  766.02  Hotels, Restaurants & Leisure 2026-12-01 169.16 2026-12-02 175.05  3.48 
+   PM Philip Morris International Inc. 2877.75                        Tobacco 2026-12-01 179.74  2026-12-02 185.9  3.43 
+ MSCI                        MSCI Inc.  473.83             Financial Services 2026-12-01 645.36 2026-12-02 666.88  3.33 
+ RPRX               Royalty Pharma PLC  410.28                Pharmaceuticals   2026-12-01 69.8  2026-12-02 72.11  3.31 
+BUDFF          Anheuser-Busch Inbev SA 1416.86                      Beverages  2026-12-01 77.24  2026-12-02 79.76  3.26 
+ DLTR                  Dollar Tree Inc  267.36                         Retail 2026-12-01 142.59 2026-12-02 147.09  3.16 
+  BRO                Brown & Brown Inc  250.54                      Insurance  2026-12-01 73.75  2026-12-02 76.08  3.16 
+
+=== 市值超过1000亿的涨跌榜前20名股票 ===
+ 股票代码                     公司名称                     市值(亿)                 板块                      昨天收盘               今天收盘        涨跌幅(%)
+ MRNA                               Moderna, Inc.  1038.08                  Biotechnology  2026-12-01 238.53   2026-12-02 252.0  5.65 
+ AMGN                                   Amgen Inc  2604.90                  Biotechnology  2026-12-01 466.63  2026-12-02 484.65  3.86 
+   PM            Philip Morris International Inc.  2877.75                        Tobacco  2026-12-01 179.74   2026-12-02 185.9  3.43 
+BUDFF                     Anheuser-Busch Inbev SA  1416.86                      Beverages   2026-12-01 77.24   2026-12-02 79.76  3.26 
+  CVS                      CVS Health Corporation  1058.00                    Health Care    2026-12-01 81.0   2026-12-02 83.43  3.00 
+  TMO               Thermo Fisher Scientific Inc.  2569.58 Life Sciences Tools & Services  2026-12-01 676.96  2026-12-02 697.18  2.99 
+ REGN             Regeneron Pharmaceuticals, Inc.  1034.38                  Biotechnology  2026-12-01 977.83 2026-12-02 1005.86  2.87 
+ VRTX         Vertex Pharmaceuticals Incorporated  1416.54                  Biotechnology  2026-12-01 519.73  2026-12-02 532.37  2.43 
+  NEE                        NextEra Energy, Inc.  1833.78                      Utilities   2026-12-01 85.73   2026-12-02 87.75  2.36 
+  LLY                       Eli Lilly and Company 13337.69                Pharmaceuticals 2026-12-01 1376.94 2026-12-02 1408.28  2.28 
+  AXP                    American Express Company  2152.34             Financial Services  2026-12-01 314.51  2026-12-02 321.52  2.23 
+  MRK                              Merck & Co Inc  3577.93                Pharmaceuticals   2026-12-01 141.1  2026-12-02 144.14  2.15 
+  DHR                         Danaher Corporation  1608.80 Life Sciences Tools & Services  2026-12-01 224.79   2026-12-02 229.6  2.14 
+  ABT                         Abbott Laboratories  1848.52                    Health Care  2026-12-01 104.85  2026-12-02 107.06  2.10 
+  ACN                               Accenture PLC  1364.47                     Technology  2026-12-01 227.66  2026-12-02 232.39  2.08 
+  IBM International Business Machines Corporation  2353.63                     Technology  2026-12-01 246.54  2026-12-02 251.63  2.06 
+  MCD                             McDonald's Corp  1941.93  Hotels, Restaurants & Leisure  2026-12-01 271.82   2026-12-02 277.4  2.05 
+  BMY                Bristol-Myers Squibb Company  1287.16                Pharmaceuticals   2026-12-01 61.67   2026-12-02 62.88  1.96 
+   MA                     Mastercard Incorporated  5861.01             Financial Services  2026-12-01 661.42  2026-12-02 673.82  1.87 
+   MO                            Altria Group Inc  1278.18                        Tobacco   2026-12-01 75.64   2026-12-02 77.01  1.81 
