@@ -1,0 +1,138 @@
+
+=== 涨幅榜前20名股票 ===
+ 股票代码                    公司名称                    市值(亿)               板块                    昨天收盘             今天收盘        涨跌幅(%) 
+ FCHL                Fitness Champs Holdings Ltd  2.99 Diversified Consumer Services  2026-12-02 0.01  2026-12-03 1.48 21042.86
+ CHSN              Chanson International Holding  0.00                        Retail  2026-12-02 0.04  2026-12-03 5.49 13976.92
+  INV                             Innventure Inc  0.05            Financial Services  2026-12-02 0.05  2026-12-03 0.28   439.22
+ ADTX                                 Aditxt Inc  0.00                 Biotechnology   2026-12-02 0.0   2026-12-03 0.0   200.00
+CMBMF               Cambium Networks Corporation  0.00                Communications   2026-12-02 0.0   2026-12-03 0.0   200.00
+ AUID                                 Authid Inc  0.03                    Technology  2026-12-02 0.16  2026-12-03 0.42   160.12
+ CCTG CCSC Technology International Holdings Ltd  0.03          Electrical Equipment  2026-12-02 5.01 2026-12-03 12.31   145.95
+  FGL                          Founder Group Ltd  0.00                  Construction  2026-12-02 0.53  2026-12-03 1.17   122.43
+  QXL                         Quantum X Labs Inc  0.44                         Media   2026-12-02 2.0  2026-12-03 4.17   108.50
+AFMDQ                                 Affimed NV  0.01                 Biotechnology   2026-12-02 0.0   2026-12-03 0.0   100.00
+ QCLS                       Q/C Technologies Inc  0.04               Pharmaceuticals  2026-12-02 0.29  2026-12-03 0.46    58.54
+ LICN                   Lichen International Ltd  0.00         Professional Services  2026-12-02 1.35  2026-12-03 2.14    58.52
+ SHFS                           SHF Holdings Inc  0.01            Financial Services   2026-12-02 0.0  2026-12-03 0.01    50.00
+ AIEV               Thunder Power Holdings, Inc.  0.09                   Automobiles  2026-12-02 0.07   2026-12-03 0.1    48.57
+ SGLY          Singularity Future Technology Ltd  0.03 Transportation Infrastructure  2026-12-02 3.25   2026-12-03 4.7    44.62
+ LINK                  Interlink Electronics Inc  0.66          Electrical Equipment  2026-12-02 2.88  2026-12-03 4.16    44.62
+ CYAB                                 Cyabra Inc  0.03                    Technology  2026-12-02 1.48  2026-12-03 2.11    42.57
+ EDBL                       Edible Garden AG Inc  0.02                 Food Products  2026-12-02 2.36  2026-12-03 3.35    41.95
+FAASF                              DigiAsia Corp  0.01            Financial Services  2026-12-02 0.01  2026-12-03 0.01    40.85
+ ARQQ                          Arqit Quantum Inc  4.53                    Technology 2026-12-02 18.73 2026-12-03 26.05    39.12
+
+=== 市值超过20亿的涨幅榜前20名股票 ===
+股票代码                   公司名称                   市值(亿)                板块                     昨天收盘              今天收盘       涨跌幅(%)
+NTSK                          Netskope, Inc.  151.30                    Technology  2026-12-02 28.32  2026-12-03 37.03 30.76 
+ QNT                          Quantinuum Inc  149.26                    Technology  2026-12-02 43.99  2026-12-03 56.15 27.64 
+IONQ                              IonQ, Inc.  149.81                Semiconductors  2026-12-02 28.79  2026-12-03 34.64 20.32 
+BIIB                             Biogen Inc.  455.66                 Biotechnology 2026-12-02 259.67 2026-12-03 308.25 18.71 
+FFIV                                F5, Inc.  223.13                    Technology 2026-12-02 331.72  2026-12-03 391.9 18.14 
+LSCC       Lattice Semiconductor Corporation  204.76                Semiconductors 2026-12-02 121.92 2026-12-03 143.97 18.09 
+ RSI           Rush Street Interactive, Inc.   29.77 Hotels, Restaurants & Leisure  2026-12-02 10.95  2026-12-03 12.91 17.90 
+SAIL                         SailPoint, Inc.  156.77                    Technology  2026-12-02 23.34  2026-12-03 27.46 17.65 
+RBRK                            Rubrik, Inc.  246.15                    Technology 2026-12-02 102.01 2026-12-03 118.74 16.40 
+RGTI                 Rigetti Computing, Inc.   41.24                Semiconductors  2026-12-02 10.36  2026-12-03 12.03 16.12 
+QLYS                            Qualys, Inc.   85.07                    Technology 2026-12-02 211.24  2026-12-03 243.7 15.37 
+  ZS                           Zscaler, Inc.  387.79                    Technology 2026-12-02 264.94 2026-12-03 302.75 14.27 
+LYCA                Lycia Therapeutics, Inc.   24.78                           N/A  2026-12-02 37.81  2026-12-03 42.96 13.62 
+QBTS                     D-Wave Quantum Inc.   40.44                    Technology   2026-12-02 9.38  2026-12-03 10.64 13.43 
+ NET                        Cloudflare, Inc. 1329.88                    Technology 2026-12-02 329.98 2026-12-03 373.65 13.23 
+MAAS                               Maase Inc   63.99                     Insurance  2026-12-02 12.83  2026-12-03 14.47 12.78 
+SAIC Science Applications International Corp   70.88         Professional Services 2026-12-02 150.01 2026-12-03 169.18 12.78 
+NBIS                         Nebius Group NV  336.40                    Technology 2026-12-02 102.32 2026-12-03 114.85 12.25 
+TENB                   Tenable Holdings, Inc   58.49                    Technology  2026-12-02 49.89  2026-12-03 55.97 12.19 
+ BAH Booz Allen Hamilton Holding Corporation  116.30         Professional Services  2026-12-02 88.07  2026-12-03 98.06 11.34 
+
+=== 市值超过50亿的涨幅榜前20名股票 ===
+股票代码                   公司名称                   市值(亿)                板块                     昨天收盘              今天收盘       涨跌幅(%)
+NTSK                          Netskope, Inc.  151.30                    Technology  2026-12-02 28.32  2026-12-03 37.03 30.76 
+ QNT                          Quantinuum Inc  149.26                    Technology  2026-12-02 43.99  2026-12-03 56.15 27.64 
+IONQ                              IonQ, Inc.  149.81                Semiconductors  2026-12-02 28.79  2026-12-03 34.64 20.32 
+BIIB                             Biogen Inc.  455.66                 Biotechnology 2026-12-02 259.67 2026-12-03 308.25 18.71 
+FFIV                                F5, Inc.  223.13                    Technology 2026-12-02 331.72  2026-12-03 391.9 18.14 
+LSCC       Lattice Semiconductor Corporation  204.76                Semiconductors 2026-12-02 121.92 2026-12-03 143.97 18.09 
+SAIL                         SailPoint, Inc.  156.77                    Technology  2026-12-02 23.34  2026-12-03 27.46 17.65 
+RBRK                            Rubrik, Inc.  246.15                    Technology 2026-12-02 102.01 2026-12-03 118.74 16.40 
+QLYS                            Qualys, Inc.   85.07                    Technology 2026-12-02 211.24  2026-12-03 243.7 15.37 
+  ZS                           Zscaler, Inc.  387.79                    Technology 2026-12-02 264.94 2026-12-03 302.75 14.27 
+ NET                        Cloudflare, Inc. 1329.88                    Technology 2026-12-02 329.98 2026-12-03 373.65 13.23 
+MAAS                               Maase Inc   63.99                     Insurance  2026-12-02 12.83  2026-12-03 14.47 12.78 
+SAIC Science Applications International Corp   70.88         Professional Services 2026-12-02 150.01 2026-12-03 169.18 12.78 
+NBIS                         Nebius Group NV  336.40                    Technology 2026-12-02 102.32 2026-12-03 114.85 12.25 
+TENB                   Tenable Holdings, Inc   58.49                    Technology  2026-12-02 49.89  2026-12-03 55.97 12.19 
+ BAH Booz Allen Hamilton Holding Corporation  116.30         Professional Services  2026-12-02 88.07  2026-12-03 98.06 11.34 
+FTNT                          Fortinet, Inc. 1209.19                    Technology 2026-12-02 147.84 2026-12-03 164.58 11.32 
+ENTG                            Entegris Inc  260.95                Semiconductors 2026-12-02 153.67 2026-12-03 170.78 11.13 
+OKTA                              Okta, Inc.  405.77                    Technology 2026-12-02 210.34 2026-12-03 232.17 10.38 
+SGHC                            SGHC Limited   58.43 Hotels, Restaurants & Leisure  2026-12-02 10.53   2026-12-03 11.5  9.21 
+
+=== 市值超过100亿的涨幅榜前20名股票 ===
+ 股票代码                     公司名称                     市值(亿)             板块                 昨天收盘              今天收盘       涨跌幅(%)
+ NTSK                              Netskope, Inc.   151.30            Technology  2026-12-02 28.32  2026-12-03 37.03 30.76 
+  QNT                              Quantinuum Inc   149.26            Technology  2026-12-02 43.99  2026-12-03 56.15 27.64 
+ IONQ                                  IonQ, Inc.   149.81        Semiconductors  2026-12-02 28.79  2026-12-03 34.64 20.32 
+ BIIB                                 Biogen Inc.   455.66         Biotechnology 2026-12-02 259.67 2026-12-03 308.25 18.71 
+ FFIV                                    F5, Inc.   223.13            Technology 2026-12-02 331.72  2026-12-03 391.9 18.14 
+ LSCC           Lattice Semiconductor Corporation   204.76        Semiconductors 2026-12-02 121.92 2026-12-03 143.97 18.09 
+ SAIL                             SailPoint, Inc.   156.77            Technology  2026-12-02 23.34  2026-12-03 27.46 17.65 
+ RBRK                                Rubrik, Inc.   246.15            Technology 2026-12-02 102.01 2026-12-03 118.74 16.40 
+   ZS                               Zscaler, Inc.   387.79            Technology 2026-12-02 264.94 2026-12-03 302.75 14.27 
+  NET                            Cloudflare, Inc.  1329.88            Technology 2026-12-02 329.98 2026-12-03 373.65 13.23 
+ NBIS                             Nebius Group NV   336.40            Technology 2026-12-02 102.32 2026-12-03 114.85 12.25 
+  BAH     Booz Allen Hamilton Holding Corporation   116.30 Professional Services  2026-12-02 88.07  2026-12-03 98.06 11.34 
+ FTNT                              Fortinet, Inc.  1209.19            Technology 2026-12-02 147.84 2026-12-03 164.58 11.32 
+ ENTG                                Entegris Inc   260.95        Semiconductors 2026-12-02 153.67 2026-12-03 170.78 11.13 
+ OKTA                                  Okta, Inc.   405.77            Technology 2026-12-02 210.34 2026-12-03 232.17 10.38 
+ NXPI                       NXP Semiconductors NV   722.94        Semiconductors 2026-12-02 263.51 2026-12-03 286.82  8.85 
+LRLCF                                  L'Oreal SA  2427.86     Consumer products 2026-12-02 475.25 2026-12-03 516.69  8.72 
+  IBM International Business Machines Corporation  2595.96            Technology 2026-12-02 252.66 2026-12-03 274.67  8.71 
+ CHKP      Check Point Software Technologies Ltd.   179.98            Technology 2026-12-02 162.77 2026-12-03 176.28  8.30 
+  ANT                              Anthropic, PBC 16178.98            Technology 2026-12-02 111.78 2026-12-03 121.04  8.28 
+
+=== 市值超过200亿的涨幅榜前20名股票 ===
+ 股票代码                     公司名称                     市值(亿)           板块               昨天收盘              今天收盘       涨跌幅(%)
+ BIIB                                 Biogen Inc.   455.66     Biotechnology 2026-12-02 259.67 2026-12-03 308.25 18.71 
+ FFIV                                    F5, Inc.   223.13        Technology 2026-12-02 331.72  2026-12-03 391.9 18.14 
+ LSCC           Lattice Semiconductor Corporation   204.76    Semiconductors 2026-12-02 121.92 2026-12-03 143.97 18.09 
+ RBRK                                Rubrik, Inc.   246.15        Technology 2026-12-02 102.01 2026-12-03 118.74 16.40 
+   ZS                               Zscaler, Inc.   387.79        Technology 2026-12-02 264.94 2026-12-03 302.75 14.27 
+  NET                            Cloudflare, Inc.  1329.88        Technology 2026-12-02 329.98 2026-12-03 373.65 13.23 
+ NBIS                             Nebius Group NV   336.40        Technology 2026-12-02 102.32 2026-12-03 114.85 12.25 
+ FTNT                              Fortinet, Inc.  1209.19        Technology 2026-12-02 147.84 2026-12-03 164.58 11.32 
+ ENTG                                Entegris Inc   260.95    Semiconductors 2026-12-02 153.67 2026-12-03 170.78 11.13 
+ OKTA                                  Okta, Inc.   405.77        Technology 2026-12-02 210.34 2026-12-03 232.17 10.38 
+ NXPI                       NXP Semiconductors NV   722.94    Semiconductors 2026-12-02 263.51 2026-12-03 286.82  8.85 
+LRLCF                                  L'Oreal SA  2427.86 Consumer products 2026-12-02 475.25 2026-12-03 516.69  8.72 
+  IBM International Business Machines Corporation  2595.96        Technology 2026-12-02 252.66 2026-12-03 274.67  8.71 
+  ANT                              Anthropic, PBC 16178.98        Technology 2026-12-02 111.78 2026-12-03 121.04  8.28 
+ MCHP                    Microchip Technology Inc   363.73    Semiconductors  2026-12-02 61.83  2026-12-03 66.84  8.10 
+ CSCO                           Cisco Systems Inc  4299.63    Communications 2026-12-02 101.44 2026-12-03 109.06  7.51 
+ ALNY               Alnylam Pharmaceuticals, Inc.   236.99     Biotechnology 2026-12-02 164.66 2026-12-03 176.94  7.46 
+  AMD                Advanced Micro Devices, Inc.  8043.48    Semiconductors 2026-12-02 457.75 2026-12-03 490.43  7.14 
+    P                                Everpure Inc   397.61        Technology 2026-12-02 111.62 2026-12-03 119.32  6.90 
+  ACN                               Accenture PLC  1475.82        Technology 2026-12-02 235.43  2026-12-03 249.7  6.06 
+
+=== 市值超过1000亿的涨跌榜前20名股票 ===
+ 股票代码                     公司名称                     市值(亿)            板块                 昨天收盘              今天收盘        涨跌幅(%)
+  NET                            Cloudflare, Inc.  1329.88           Technology 2026-12-02 329.98  2026-12-03 373.65 13.23 
+ FTNT                              Fortinet, Inc.  1209.19           Technology 2026-12-02 147.84  2026-12-03 164.58 11.32 
+LRLCF                                  L'Oreal SA  2427.86    Consumer products 2026-12-02 475.25  2026-12-03 516.69  8.72 
+  IBM International Business Machines Corporation  2595.96           Technology 2026-12-02 252.66  2026-12-03 274.67  8.71 
+  ANT                              Anthropic, PBC 16178.98           Technology 2026-12-02 111.78  2026-12-03 121.04  8.28 
+ CSCO                           Cisco Systems Inc  4299.63       Communications 2026-12-02 101.44  2026-12-03 109.06  7.51 
+  AMD                Advanced Micro Devices, Inc.  8043.48       Semiconductors 2026-12-02 457.75  2026-12-03 490.43  7.14 
+  ACN                               Accenture PLC  1475.82           Technology 2026-12-02 235.43   2026-12-03 249.7  6.06 
+ LRCX                    Lam Research Corporation  2635.00       Semiconductors 2026-12-02 199.11  2026-12-03 210.94  5.94 
+   MU                     Micron Technology, Inc.  9749.19       Semiconductors 2026-12-02 719.51   2026-12-03 761.1  5.78 
+ DELL                       Dell Technologies Inc  2391.80           Technology 2026-12-02 357.15  2026-12-03 376.18  5.33 
+ KLAC                             KLA Corporation  2010.34       Semiconductors 2026-12-02 146.96  2026-12-03 154.29  4.99 
+ MRVL                    Marvell Technology, Inc.  1417.85       Semiconductors 2026-12-02 153.92  2026-12-03 161.45  4.89 
+ INTC                                  Intel Corp  3351.64       Semiconductors   2026-12-02 60.5   2026-12-03 63.06  4.23 
+  ADI                        Analog Devices, Inc.  1766.06       Semiconductors 2026-12-02 351.77  2026-12-03 365.89  4.01 
+ AMAT                       Applied Materials Inc  2730.61       Semiconductors 2026-12-02 331.23  2026-12-03 344.08  3.88 
+  TXN              Texas Instruments Incorporated  2673.87       Semiconductors 2026-12-02 284.85  2026-12-03 294.63  3.43 
+ASMLF                             ASML Holding NV  4612.85       Semiconductors 2026-12-02 1315.0 2026-12-03 1358.58  3.31 
+   DE                                  Deere & Co  1795.14            Machinery 2026-12-02 645.51  2026-12-03 665.79  3.14 
+  GEV                             GE Vernova Inc.  2226.97 Electrical Equipment 2026-12-02 819.28  2026-12-03 841.39  2.70 
