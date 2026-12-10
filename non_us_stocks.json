@@ -64192,5 +64192,53 @@
     "name": "High Arctic Overseas Holdings Corp",
     "country": "CA",
     "added_date": "2026-12-05 03:02:50"
+  },
+  "SDNKF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "Soda Nikka Co Ltd",
+    "country": "JP",
+    "added_date": "2026-12-10 09:43:05"
+  },
+  "NRSTF": {
+    "exchange": "TEL AVIV STOCK EXCHANGE",
+    "name": "Norstar Holdings Inc",
+    "country": "IL",
+    "added_date": "2026-12-10 09:44:28"
+  },
+  "HNHCF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "Honeys Holdings Co Ltd",
+    "country": "JP",
+    "added_date": "2026-12-10 10:03:06"
+  },
+  "YMECF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "Yamaichi Electronics Co Ltd",
+    "country": "JP",
+    "added_date": "2026-12-10 10:05:58"
+  },
+  "ATMMD": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Atomic Minerals Corp",
+    "country": "CA",
+    "added_date": "2026-12-10 10:19:57"
+  },
+  "NRBKF": {
+    "exchange": "NASDAQ OMX NORDIC",
+    "name": "Norion Bank AB",
+    "country": "SE",
+    "added_date": "2026-12-10 10:50:11"
+  },
+  "BIGLF": {
+    "exchange": "LONDON STOCK EXCHANGE",
+    "name": "Big Technologies PLC",
+    "country": "GB",
+    "added_date": "2026-12-10 11:12:01"
+  },
+  "TAPIF": {
+    "exchange": "AQUIS",
+    "name": "Tap Global Group PLC",
+    "country": "GB",
+    "added_date": "2026-12-10 11:13:39"
   }
 }
