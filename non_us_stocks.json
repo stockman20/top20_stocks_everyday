@@ -64240,5 +64240,23 @@
     "name": "Tap Global Group PLC",
     "country": "GB",
     "added_date": "2026-12-10 11:13:39"
+  },
+  "PBIMF": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Bioxyne Ltd",
+    "country": "AU",
+    "added_date": "2026-12-11 11:33:03"
+  },
+  "RMTHF": {
+    "exchange": "TEL AVIV STOCK EXCHANGE",
+    "name": "Matrix IT Ltd",
+    "country": "IL",
+    "added_date": "2026-12-11 12:01:17"
+  },
+  "JLMGF": {
+    "exchange": "SHENZHEN STOCK EXCHANGE",
+    "name": "Jl Mag Rare-Earth Co Ltd",
+    "country": "CN",
+    "added_date": "2026-12-11 12:20:21"
   }
 }
