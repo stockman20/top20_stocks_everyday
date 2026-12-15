@@ -64264,5 +64264,35 @@
     "name": "Tornado Infrastructure Equipment Ltd",
     "country": "CA",
     "added_date": "2026-12-14 11:22:07"
+  },
+  "TXR": {
+    "exchange": "TORONTO STOCK EXCHANGE",
+    "name": "Torex Gold Resources Inc",
+    "country": "CA",
+    "added_date": "2026-12-15 16:02:43"
+  },
+  "CZZL": {
+    "exchange": "AEQUITAS NEO EXCHANGE",
+    "name": "Cizzle Brands Corp",
+    "country": "CA",
+    "added_date": "2026-12-15 16:07:09"
+  },
+  "SIRED": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Sirios Resources Inc",
+    "country": "CA",
+    "added_date": "2026-12-15 16:08:40"
+  },
+  "VRSA": {
+    "exchange": "TORONTO STOCK EXCHANGE",
+    "name": "Versabank",
+    "country": "CA",
+    "added_date": "2026-12-15 16:10:01"
+  },
+  "VLTLD": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "LibertyStream Infrastructure Partners Inc",
+    "country": "CA",
+    "added_date": "2026-12-15 16:13:00"
   }
 }

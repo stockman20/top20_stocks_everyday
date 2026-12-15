@@ -1,0 +1,138 @@
+
+=== 涨幅榜前20名股票 ===
+ 股票代码                    公司名称                   市值(亿)               板块                    昨天收盘            今天收盘      涨跌幅(%)
+ BZAI                       Blaize Holdings Inc  0.12                Semiconductors 2026-12-14 0.08 2026-12-15 0.29 249.52
+ HLSQ Tessera Defense and Homeland Security Inc  0.00                 Biotechnology 2026-12-14 0.01 2026-12-15 0.03 128.18
+ AUUD                               Auddia Inc.  0.01                    Technology 2026-12-14 1.27 2026-12-15 2.77 118.11
+ KYNB                          Kyntra Bio, Inc.  0.07                 Biotechnology 2026-12-14 1.66 2026-12-15 2.45  47.59
+ APCX                     AppTech Payments Corp  0.05            Financial Services 2026-12-14 0.12 2026-12-15 0.18  46.34
+ CGTL   Creative Global Technology Holdings Ltd  0.04          Electrical Equipment 2026-12-14 2.13 2026-12-15 2.98  40.01
+ ATPC                            Agape ATP Corp  0.01                   Health Care 2026-12-14 1.16 2026-12-15 1.56  34.48
+ ZBAO                     Zhibao Technology Inc  0.02                     Insurance  2026-12-14 0.1 2026-12-15 0.12  25.83
+ HODO                         House of Doge Inc  0.00            Financial Services  2026-12-14 0.0  2026-12-15 0.0  25.00
+ YAAS                     Youxin Technology Ltd  0.12                    Technology 2026-12-14 2.37 2026-12-15 2.94  24.04
+ PUSA                       Powerus Corporation  3.31 Hotels, Restaurants & Leisure 2026-12-14 1.94 2026-12-15 2.33  20.10
+  IZM                          ICZOOM Group Inc  0.04          Electrical Equipment 2026-12-14 1.67 2026-12-15 2.01  20.06
+ SGRP                            SPAR Group Inc  0.10                         Media 2026-12-14 0.35 2026-12-15 0.42  20.00
+BGICF                          Birks Group Inc.  0.04                        Retail 2026-12-14 0.14 2026-12-15 0.17  19.57
+ COOT          Australian Oilseeds Holdings Ltd  0.09                 Food Products 2026-12-14 0.14 2026-12-15 0.17  19.29
+  KDK                             Kodiak AI Inc  2.76               Auto Components 2026-12-14 1.35 2026-12-15 1.61  18.89
+ CDLX                            Cardlytics Inc  0.05                         Media 2026-12-14 0.86 2026-12-15 1.02  18.59
+ YTRA                          Yatra Online Inc  0.51 Hotels, Restaurants & Leisure 2026-12-14 0.92 2026-12-15 1.09  18.48
+KPTIQ              Karyopharm Therapeutics Inc.  0.01                 Biotechnology 2026-12-14 0.01 2026-12-15 0.01  18.18
+ BYND                         Beyond Meat, Inc.  1.47                 Food Products 2026-12-14 7.85 2026-12-15 9.24  17.71
+
+=== 市值超过20亿的涨幅榜前20名股票 ===
+股票代码            公司名称            市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+RLAY  Relay Therapeutics, Inc.    43.26                  Biotechnology  2026-12-14 19.58  2026-12-15 22.79 16.39 
+MANE Veradermics, Incorporated    54.33                Pharmaceuticals 2026-12-14 128.75 2026-12-15 144.62 12.32 
+ QNT            Quantinuum Inc   135.01                     Technology  2026-12-14 50.79  2026-12-15 56.31 10.87 
+ORCL        Oracle Corporation  3066.39                     Technology   2026-12-14 98.6 2026-12-15 107.77  9.30 
+ KOD      Kodiak Sciences Inc.    77.85                  Biotechnology 2026-12-14 119.04 2026-12-15 128.96  8.33 
+ XXI    Twenty One Capital Inc    30.82             Financial Services   2026-12-14 3.91   2026-12-15 4.24  8.31 
+ NET          Cloudflare, Inc.  1108.82                     Technology 2026-12-14 311.54  2026-12-15 333.0  6.89 
+VSAT                Viasat Inc   106.10                 Communications  2026-12-14 62.54  2026-12-15 66.79  6.80 
+CBRS      Cerebras Systems Inc   233.94                 Semiconductors 2026-12-14 102.03 2026-12-15 108.48  6.32 
+RBRK              Rubrik, Inc.   208.27                     Technology  2026-12-14 99.55 2026-12-15 105.35  5.82 
+RKLB           Rocket Lab Corp   359.75            Aerospace & Defense  2026-12-14 56.92  2026-12-15 60.01  5.43 
+IONQ                IonQ, Inc.   131.46                 Semiconductors   2026-12-14 28.4  2026-12-15 29.94  5.42 
+ SYM             Symbotic Inc.   185.86                      Machinery  2026-12-14 30.73  2026-12-15 32.37  5.34 
+ RUM            RUM Group Inc.    20.04                          Media   2026-12-14 4.04   2026-12-15 4.25  5.14 
+CELC             Celcuity Inc.    30.08                  Biotechnology  2026-12-14 61.24  2026-12-15 64.09  4.65 
+FSLY              Fastly, Inc.    27.90                     Technology  2026-12-14 17.31  2026-12-15 18.11  4.62 
+ TXG        10x Genomics, Inc.    78.95 Life Sciences Tools & Services  2026-12-14 60.35   2026-12-15 63.0  4.39 
+ILMN              Illumina Inc   303.67 Life Sciences Tools & Services 2026-12-14 200.84 2026-12-15 209.63  4.38 
+FLEX                  Flex Ltd   264.31           Electrical Equipment  2026-12-14 71.54  2026-12-15 74.65  4.35 
+ ANT            Anthropic, PBC 16469.04                     Technology 2026-12-14 123.21 2026-12-15 128.47  4.27 
+
+=== 市值超过50亿的涨幅榜前20名股票 ===
+股票代码                    公司名称                    市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+MANE                 Veradermics, Incorporated    54.33                Pharmaceuticals 2026-12-14 128.75 2026-12-15 144.62 12.32 
+ QNT                            Quantinuum Inc   135.01                     Technology  2026-12-14 50.79  2026-12-15 56.31 10.87 
+ORCL                        Oracle Corporation  3066.39                     Technology   2026-12-14 98.6 2026-12-15 107.77  9.30 
+ KOD                      Kodiak Sciences Inc.    77.85                  Biotechnology 2026-12-14 119.04 2026-12-15 128.96  8.33 
+ NET                          Cloudflare, Inc.  1108.82                     Technology 2026-12-14 311.54  2026-12-15 333.0  6.89 
+VSAT                                Viasat Inc   106.10                 Communications  2026-12-14 62.54  2026-12-15 66.79  6.80 
+CBRS                      Cerebras Systems Inc   233.94                 Semiconductors 2026-12-14 102.03 2026-12-15 108.48  6.32 
+RBRK                              Rubrik, Inc.   208.27                     Technology  2026-12-14 99.55 2026-12-15 105.35  5.82 
+RKLB                           Rocket Lab Corp   359.75            Aerospace & Defense  2026-12-14 56.92  2026-12-15 60.01  5.43 
+IONQ                                IonQ, Inc.   131.46                 Semiconductors   2026-12-14 28.4  2026-12-15 29.94  5.42 
+ SYM                             Symbotic Inc.   185.86                      Machinery  2026-12-14 30.73  2026-12-15 32.37  5.34 
+ TXG                        10x Genomics, Inc.    78.95 Life Sciences Tools & Services  2026-12-14 60.35   2026-12-15 63.0  4.39 
+ILMN                              Illumina Inc   303.67 Life Sciences Tools & Services 2026-12-14 200.84 2026-12-15 209.63  4.38 
+FLEX                                  Flex Ltd   264.31           Electrical Equipment  2026-12-14 71.54  2026-12-15 74.65  4.35 
+ ANT                            Anthropic, PBC 16469.04                     Technology 2026-12-14 123.21 2026-12-15 128.47  4.27 
+SMTC                       Semtech Corporation   100.37                 Semiconductors 2026-12-14 107.04 2026-12-15 111.56  4.22 
+SANM                       Sanmina Corporation    81.50           Electrical Equipment  2026-12-14 154.4 2026-12-15 160.66  4.06 
+  FN                                  Fabrinet   112.83           Electrical Equipment  2026-12-14 315.9 2026-12-15 328.24  3.91 
+ NRG                            NRG Energy Inc   209.71                      Utilities  2026-12-14 99.85 2026-12-15 103.65  3.81 
+KTOS Kratos Defense & Security Solutions, Inc.    61.36            Aerospace & Defense  2026-12-14 32.59  2026-12-15 33.81  3.74 
+
+=== 市值超过100亿的涨幅榜前20名股票 ===
+股票代码                    公司名称                    市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+ QNT                            Quantinuum Inc   135.01                     Technology  2026-12-14 50.79  2026-12-15 56.31 10.87 
+ORCL                        Oracle Corporation  3066.39                     Technology   2026-12-14 98.6 2026-12-15 107.77  9.30 
+ NET                          Cloudflare, Inc.  1108.82                     Technology 2026-12-14 311.54  2026-12-15 333.0  6.89 
+VSAT                                Viasat Inc   106.10                 Communications  2026-12-14 62.54  2026-12-15 66.79  6.80 
+CBRS                      Cerebras Systems Inc   233.94                 Semiconductors 2026-12-14 102.03 2026-12-15 108.48  6.32 
+RBRK                              Rubrik, Inc.   208.27                     Technology  2026-12-14 99.55 2026-12-15 105.35  5.82 
+RKLB                           Rocket Lab Corp   359.75            Aerospace & Defense  2026-12-14 56.92  2026-12-15 60.01  5.43 
+IONQ                                IonQ, Inc.   131.46                 Semiconductors   2026-12-14 28.4  2026-12-15 29.94  5.42 
+ SYM                             Symbotic Inc.   185.86                      Machinery  2026-12-14 30.73  2026-12-15 32.37  5.34 
+ILMN                              Illumina Inc   303.67 Life Sciences Tools & Services 2026-12-14 200.84 2026-12-15 209.63  4.38 
+FLEX                                  Flex Ltd   264.31           Electrical Equipment  2026-12-14 71.54  2026-12-15 74.65  4.35 
+ ANT                            Anthropic, PBC 16469.04                     Technology 2026-12-14 123.21 2026-12-15 128.47  4.27 
+SMTC                       Semtech Corporation   100.37                 Semiconductors 2026-12-14 107.04 2026-12-15 111.56  4.22 
+  FN                                  Fabrinet   112.83           Electrical Equipment  2026-12-14 315.9 2026-12-15 328.24  3.91 
+ NRG                            NRG Energy Inc   209.71                      Utilities  2026-12-14 99.85 2026-12-15 103.65  3.81 
+SHOP                              Shopify Inc.  2112.86                     Technology 2026-12-14 164.23  2026-12-15 170.3  3.70 
+MTSI MACOM Technology Solutions Holdings, Inc.   177.69                 Semiconductors  2026-12-14 231.4 2026-12-15 239.73  3.60 
+  MU                   Micron Technology, Inc.  9474.43                 Semiconductors 2026-12-14 739.65 2026-12-15 765.27  3.46 
+  DT                            Dynatrace, Inc   133.26                     Technology  2026-12-14 46.44  2026-12-15 47.99  3.34 
+LITE                    Lumentum Holdings Inc.   521.57                 Communications 2026-12-14 575.05 2026-12-15 593.98  3.29 
+
+=== 市值超过200亿的涨幅榜前20名股票 ===
+股票代码                公司名称                 市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+ORCL                 Oracle Corporation  3066.39                     Technology   2026-12-14 98.6 2026-12-15 107.77  9.30 
+ NET                   Cloudflare, Inc.  1108.82                     Technology 2026-12-14 311.54  2026-12-15 333.0  6.89 
+CBRS               Cerebras Systems Inc   233.94                 Semiconductors 2026-12-14 102.03 2026-12-15 108.48  6.32 
+RBRK                       Rubrik, Inc.   208.27                     Technology  2026-12-14 99.55 2026-12-15 105.35  5.82 
+RKLB                    Rocket Lab Corp   359.75            Aerospace & Defense  2026-12-14 56.92  2026-12-15 60.01  5.43 
+ILMN                       Illumina Inc   303.67 Life Sciences Tools & Services 2026-12-14 200.84 2026-12-15 209.63  4.38 
+FLEX                           Flex Ltd   264.31           Electrical Equipment  2026-12-14 71.54  2026-12-15 74.65  4.35 
+ ANT                     Anthropic, PBC 16469.04                     Technology 2026-12-14 123.21 2026-12-15 128.47  4.27 
+ NRG                     NRG Energy Inc   209.71                      Utilities  2026-12-14 99.85 2026-12-15 103.65  3.81 
+SHOP                       Shopify Inc.  2112.86                     Technology 2026-12-14 164.23  2026-12-15 170.3  3.70 
+  MU            Micron Technology, Inc.  9474.43                 Semiconductors 2026-12-14 739.65 2026-12-15 765.27  3.46 
+LITE             Lumentum Holdings Inc.   521.57                 Communications 2026-12-14 575.05 2026-12-15 593.98  3.29 
+ALAB                  Astera Labs, Inc.   322.19                 Semiconductors 2026-12-14 184.34 2026-12-15 190.26  3.21 
+ CEG          Constellation Energy Corp   828.74                      Utilities  2026-12-14 235.7 2026-12-15 243.18  3.18 
+MRVL           Marvell Technology, Inc.  1295.43                 Semiconductors 2026-12-14 147.51 2026-12-15 151.97  3.02 
+ GEV                    GE Vernova Inc.  1862.21           Electrical Equipment 2026-12-14 703.58 2026-12-15 722.93  2.75 
+ HPE Hewlett Packard Enterprise Company   545.48                     Technology  2026-12-14 41.45  2026-12-15 42.58  2.71 
+ VST                       Vistra Corp.   464.42                      Utilities  2026-12-14 127.6 2026-12-15 130.83  2.53 
+OKTA                         Okta, Inc.   343.51                     Technology 2026-12-14 196.33 2026-12-15 201.18  2.47 
+LSCC  Lattice Semiconductor Corporation   218.63                 Semiconductors 2026-12-14 153.72  2026-12-15 157.4  2.39 
+
+=== 市值超过1000亿的涨跌榜前20名股票 ===
+ 股票代码                 公司名称                 市值(亿)            板块                 昨天收盘               今天收盘       涨跌幅(%)
+ ORCL                  Oracle Corporation  3066.39           Technology    2026-12-14 98.6 2026-12-15 107.77  9.30 
+  NET                    Cloudflare, Inc.  1108.82           Technology  2026-12-14 311.54  2026-12-15 333.0  6.89 
+  ANT                      Anthropic, PBC 16469.04           Technology  2026-12-14 123.21 2026-12-15 128.47  4.27 
+ SHOP                        Shopify Inc.  2112.86           Technology  2026-12-14 164.23  2026-12-15 170.3  3.70 
+   MU             Micron Technology, Inc.  9474.43       Semiconductors  2026-12-14 739.65 2026-12-15 765.27  3.46 
+ MRVL            Marvell Technology, Inc.  1295.43       Semiconductors  2026-12-14 147.51 2026-12-15 151.97  3.02 
+  GEV                     GE Vernova Inc.  1862.21 Electrical Equipment  2026-12-14 703.58 2026-12-15 722.93  2.75 
+ TSLA                           Tesla Inc 14331.51          Automobiles  2026-12-14 362.57 2026-12-15 370.47  2.18 
+ PLTR          Palantir Technologies Inc.  4238.06           Technology  2026-12-14 175.89 2026-12-15 179.34  1.96 
+  STX     Seagate Technology Holdings PLC  1206.83           Technology  2026-12-14 525.71 2026-12-15 535.29  1.82 
+ DELL               Dell Technologies Inc  1869.17           Technology  2026-12-14 298.61 2026-12-15 303.98  1.80 
+ASMLF                     ASML Holding NV  4526.52       Semiconductors 2026-12-14 1272.47 2026-12-15 1293.7  1.67 
+ META                Meta Platforms, Inc. 16849.21                Media  2026-12-14 659.14 2026-12-15 668.66  1.44 
+ FTNT                      Fortinet, Inc.  1237.03           Technology  2026-12-14 168.37 2026-12-15 170.69  1.38 
+ AVGO                        Broadcom Inc 16617.96       Semiconductors  2026-12-14 348.12 2026-12-15 352.59  1.28 
+  APP                AppLovin Corporation  1431.08                Media  2026-12-14 431.93 2026-12-15 436.84  1.14 
+ AMZN                      Amazon.com Inc 27387.52               Retail  2026-12-14 253.28 2026-12-15 255.79  0.99 
+   PM    Philip Morris International Inc.  2836.44              Tobacco  2026-12-14 181.98 2026-12-15 183.76  0.98 
+ ANET               Arista Networks, Inc.  2390.74       Communications  2026-12-14 189.23 2026-12-15 190.74  0.80 
+ SPCX Space Exploration Technologies Corp 19957.37    Telecommunication  2026-12-14 146.95 2026-12-15 148.05  0.75 
