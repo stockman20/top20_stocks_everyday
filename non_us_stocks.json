@@ -64294,5 +64294,95 @@
     "name": "LibertyStream Infrastructure Partners Inc",
     "country": "CA",
     "added_date": "2026-12-15 16:13:00"
+  },
+  "AROMF": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Stria Lithium Inc",
+    "country": "CA",
+    "added_date": "2026-12-16 09:35:22"
+  },
+  "MFEAF": {
+    "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+    "name": "Mfe-Mediaforeurope NV",
+    "country": "IT",
+    "added_date": "2026-12-16 09:36:43"
+  },
+  "MRTCF": {
+    "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+    "name": "Maire SpA",
+    "country": "IT",
+    "added_date": "2026-12-16 10:00:39"
+  },
+  "DADTF": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "DataDot Technology Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 10:09:32"
+  },
+  "AMOSD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Atomos Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 10:14:57"
+  },
+  "BSREF": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "BRS Resources Ltd",
+    "country": "CA",
+    "added_date": "2026-12-16 10:26:29"
+  },
+  "DUBRD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Dubber Corp Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 10:45:32"
+  },
+  "GOGAD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "GoGo AI Network Inc",
+    "country": "CA",
+    "added_date": "2026-12-16 10:54:57"
+  },
+  "MONGD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Montego Resources Inc",
+    "country": "CA",
+    "added_date": "2026-12-16 10:57:59"
+  },
+  "GBMRD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "GBM Resources Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 11:02:41"
+  },
+  "ZIZTD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Zip Co Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 11:02:47"
+  },
+  "STTPF": {
+    "exchange": "XETRA",
+    "name": "SCHOTT Pharma AG & Co KgaA",
+    "country": "DE",
+    "added_date": "2026-12-16 11:06:50"
+  },
+  "JMBRD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "James Bay Resources Ltd",
+    "country": "CA",
+    "added_date": "2026-12-16 11:09:01"
+  },
+  "ANDMD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Andromeda Metals Ltd",
+    "country": "AU",
+    "added_date": "2026-12-16 11:14:43"
+  },
+  "CPCPD": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "CopperCorp Resources Inc",
+    "country": "CA",
+    "added_date": "2026-12-16 11:24:03"
   }
 }
