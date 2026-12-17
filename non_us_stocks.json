@@ -64384,5 +64384,17 @@
     "name": "CopperCorp Resources Inc",
     "country": "CA",
     "added_date": "2026-12-16 11:24:03"
+  },
+  "NDMTF": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Northern Discovery Metals Inc",
+    "country": "CA",
+    "added_date": "2026-12-17 02:46:44"
+  },
+  "TAGMF": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Galaxy Ventures Inc",
+    "country": "CA",
+    "added_date": "2026-12-17 03:04:49"
   }
 }

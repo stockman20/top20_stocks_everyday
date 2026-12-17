@@ -1,0 +1,138 @@
+
+=== 涨幅榜前20名股票 ===
+股票代码                           公司名称                          市值(亿)                板块                    昨天收盘             今天收盘       涨跌幅(%)
+AMOD                                Alpha Modus Holdings Inc   0.03                    Technology  2026-12-15 0.05   2026-12-16 0.1 133.33
+CSAI                                     Cloudastructure Inc   0.00                    Technology  2026-12-15 0.38  2026-12-16 0.82 115.97
+ALUR                               Allurion Technologies Inc   0.00 Diversified Consumer Services   2026-12-15 0.0   2026-12-16 0.0 100.00
+LIDR                                                AEye Inc   0.50          Electrical Equipment  2026-12-15 0.59  2026-12-16 1.07  82.59
+SEGG                 Sports Entertainment Gaming Global Corp   0.03 Hotels, Restaurants & Leisure   2026-12-15 0.5  2026-12-16 0.79  58.48
+TMCR                              Metals Royalty Company Inc   1.33               Metals & Mining  2026-12-15 1.33  2026-12-16 1.97  48.12
+HCAI Huachen AI Parking Management Technology Holding Co Ltd   0.02                     Machinery  2026-12-15 2.47  2026-12-16 3.64  47.37
+BZAI                                     Blaize Holdings Inc   0.43                Semiconductors  2026-12-15 0.21   2026-12-16 0.3  40.09
+CCOI                    Cogent Communications Holdings, Inc.   1.72             Telecommunication  2026-12-15 2.46  2026-12-16 3.36  36.59
+CANG                                               Cango Inc   0.58                    Technology  2026-12-15 1.05  2026-12-16 1.43  36.19
+BTTC                                        Black Titan Corp   0.04                    Technology  2026-12-15 0.21  2026-12-16 0.29  35.21
+FLZH                     Flash Sports & Media Holdings, Inc.   0.00                     Machinery   2026-12-15 0.0   2026-12-16 0.0  33.33
+RZAI                                            Roze AI Inc.   0.63          Electrical Equipment  2026-12-15 0.86  2026-12-16 1.14  32.56
+SCKT                                       Socket Mobile Inc   0.01                    Technology  2026-12-15 0.07  2026-12-16 0.09  28.57
+VSEE                                         Vsee Health Inc   0.01                   Health Care  2026-12-15 0.03  2026-12-16 0.03  28.00
+ALKS                                            Alkermes Plc 114.12                 Biotechnology 2026-12-15 53.39 2026-12-16 67.91  27.20
+BRNX                                               Brenx Ltd   0.01          Electrical Equipment  2026-12-15 0.55   2026-12-16 0.7  26.71
+ETRA                              Electra Therapeutics, Inc.   6.87                 Biotechnology  2026-12-15 8.62 2026-12-16 10.92  26.68
+ECOR                                       electroCore, Inc.   0.43                   Health Care  2026-12-15 3.71  2026-12-16 4.69  26.42
+XENE                              Xenon Pharmaceuticals Inc.  36.23                 Biotechnology 2026-12-15 42.33 2026-12-16 52.86  24.88
+
+=== 市值超过20亿的涨幅榜前20名股票 ===
+股票代码               公司名称               市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ALKS                    Alkermes Plc  114.12                  Biotechnology  2026-12-15 53.39  2026-12-16 67.91 27.20 
+XENE      Xenon Pharmaceuticals Inc.   36.23                  Biotechnology  2026-12-15 42.33  2026-12-16 52.86 24.88 
+FRVO                 Fervo Energy Co   48.83                      Utilities   2026-12-15 13.5  2026-12-16 16.55 22.59 
+ JBL                      Jabil Inc.  295.01           Electrical Equipment 2026-12-15 237.56 2026-12-16 287.42 20.99 
+ TXG              10x Genomics, Inc.   94.27 Life Sciences Tools & Services  2026-12-15 61.01  2026-12-16 71.67 17.47 
+ORKA        Oruka Therapeutics, Inc.   82.57                  Biotechnology 2026-12-15 105.29 2026-12-16 121.75 15.63 
+GRAL                       Grail Inc   44.66                  Biotechnology   2026-12-15 87.0  2026-12-16 99.33 14.17 
+CIEN               Ciena Corporation  396.08                 Communications 2026-12-15 245.79 2026-12-16 279.42 13.68 
+MAAS                       Maase Inc   86.81                      Insurance  2026-12-15 17.32  2026-12-16 19.63 13.34 
+ENTG                    Entegris Inc  231.11                 Semiconductors  2026-12-15 134.8 2026-12-16 151.25 12.20 
+ MXL                 MaxLinear, Inc.   43.91                 Semiconductors  2026-12-15 43.07  2026-12-16 48.25 12.03 
+TTMI            TTM Technologies Inc   69.73           Electrical Equipment   2026-12-15 59.1  2026-12-16 66.17 11.96 
+   P                    Everpure Inc  405.42                     Technology 2026-12-15 108.29 2026-12-16 121.16 11.88 
+SNDK             SanDisk Corporation 1047.36                     Technology  2026-12-15 82.25  2026-12-16 92.01 11.87 
+SITM              SiTime Corporation  140.69                 Semiconductors 2026-12-15 139.23 2026-12-16 155.24 11.50 
+TSEM        Tower Semiconductor Ltd.  155.63                 Semiconductors 2026-12-15 123.18  2026-12-16 137.1 11.30 
+ STX Seagate Technology Holdings PLC 1302.90                     Technology 2026-12-15 510.69 2026-12-16 567.56 11.14 
+  FN                        Fabrinet  129.08           Electrical Equipment 2026-12-15 326.59 2026-12-16 361.38 10.65 
+ALAB               Astera Labs, Inc.  362.52                 Semiconductors  2026-12-15 187.8 2026-12-16 207.41 10.44 
+ALGM        Allegro Microsystems Inc   56.95                 Semiconductors  2026-12-15 27.83  2026-12-16 30.54  9.74 
+
+=== 市值超过50亿的涨幅榜前20名股票 ===
+股票代码               公司名称               市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ALKS                    Alkermes Plc  114.12                  Biotechnology  2026-12-15 53.39  2026-12-16 67.91 27.20 
+ JBL                      Jabil Inc.  295.01           Electrical Equipment 2026-12-15 237.56 2026-12-16 287.42 20.99 
+ TXG              10x Genomics, Inc.   94.27 Life Sciences Tools & Services  2026-12-15 61.01  2026-12-16 71.67 17.47 
+ORKA        Oruka Therapeutics, Inc.   82.57                  Biotechnology 2026-12-15 105.29 2026-12-16 121.75 15.63 
+CIEN               Ciena Corporation  396.08                 Communications 2026-12-15 245.79 2026-12-16 279.42 13.68 
+MAAS                       Maase Inc   86.81                      Insurance  2026-12-15 17.32  2026-12-16 19.63 13.34 
+ENTG                    Entegris Inc  231.11                 Semiconductors  2026-12-15 134.8 2026-12-16 151.25 12.20 
+TTMI            TTM Technologies Inc   69.73           Electrical Equipment   2026-12-15 59.1  2026-12-16 66.17 11.96 
+   P                    Everpure Inc  405.42                     Technology 2026-12-15 108.29 2026-12-16 121.16 11.88 
+SNDK             SanDisk Corporation 1047.36                     Technology  2026-12-15 82.25  2026-12-16 92.01 11.87 
+SITM              SiTime Corporation  140.69                 Semiconductors 2026-12-15 139.23 2026-12-16 155.24 11.50 
+TSEM        Tower Semiconductor Ltd.  155.63                 Semiconductors 2026-12-15 123.18  2026-12-16 137.1 11.30 
+ STX Seagate Technology Holdings PLC 1302.90                     Technology 2026-12-15 510.69 2026-12-16 567.56 11.14 
+  FN                        Fabrinet  129.08           Electrical Equipment 2026-12-15 326.59 2026-12-16 361.38 10.65 
+ALAB               Astera Labs, Inc.  362.52                 Semiconductors  2026-12-15 187.8 2026-12-16 207.41 10.44 
+ALGM        Allegro Microsystems Inc   56.95                 Semiconductors  2026-12-15 27.83  2026-12-16 30.54  9.74 
+NTRA                    Natera, Inc.  472.85                  Biotechnology 2026-12-15 297.44 2026-12-16 326.09  9.63 
+ AMD    Advanced Micro Devices, Inc. 7453.38                 Semiconductors 2026-12-15 415.79 2026-12-16 454.45  9.30 
+SMCI        Super Micro Computer Inc  152.40                     Technology  2026-12-15 21.09  2026-12-16 23.04  9.25 
+NBIS                 Nebius Group NV  273.57                     Technology  2026-12-15 85.57   2026-12-16 93.4  9.15 
+
+=== 市值超过100亿的涨幅榜前20名股票 ===
+股票代码                公司名称                市值(亿)            板块                 昨天收盘              今天收盘       涨跌幅(%)
+ALKS                      Alkermes Plc   114.12        Biotechnology  2026-12-15 53.39  2026-12-16 67.91 27.20 
+ JBL                        Jabil Inc.   295.01 Electrical Equipment 2026-12-15 237.56 2026-12-16 287.42 20.99 
+CIEN                 Ciena Corporation   396.08       Communications 2026-12-15 245.79 2026-12-16 279.42 13.68 
+ENTG                      Entegris Inc   231.11       Semiconductors  2026-12-15 134.8 2026-12-16 151.25 12.20 
+   P                      Everpure Inc   405.42           Technology 2026-12-15 108.29 2026-12-16 121.16 11.88 
+SNDK               SanDisk Corporation  1047.36           Technology  2026-12-15 82.25  2026-12-16 92.01 11.87 
+SITM                SiTime Corporation   140.69       Semiconductors 2026-12-15 139.23 2026-12-16 155.24 11.50 
+TSEM          Tower Semiconductor Ltd.   155.63       Semiconductors 2026-12-15 123.18  2026-12-16 137.1 11.30 
+ STX   Seagate Technology Holdings PLC  1302.90           Technology 2026-12-15 510.69 2026-12-16 567.56 11.14 
+  FN                          Fabrinet   129.08 Electrical Equipment 2026-12-15 326.59 2026-12-16 361.38 10.65 
+ALAB                 Astera Labs, Inc.   362.52       Semiconductors  2026-12-15 187.8 2026-12-16 207.41 10.44 
+NTRA                      Natera, Inc.   472.85        Biotechnology 2026-12-15 297.44 2026-12-16 326.09  9.63 
+ AMD      Advanced Micro Devices, Inc.  7453.38       Semiconductors 2026-12-15 415.79 2026-12-16 454.45  9.30 
+SMCI          Super Micro Computer Inc   152.40           Technology  2026-12-15 21.09  2026-12-16 23.04  9.25 
+NBIS                   Nebius Group NV   273.57           Technology  2026-12-15 85.57   2026-12-16 93.4  9.15 
+ TER                    Teradyne, Inc.   371.09       Semiconductors 2026-12-15 217.92 2026-12-16 237.69  9.07 
+LSCC Lattice Semiconductor Corporation   242.49       Semiconductors 2026-12-15 157.19  2026-12-16 170.5  8.47 
+LRCX          Lam Research Corporation  2309.34       Semiconductors 2026-12-15 171.27 2026-12-16 184.87  7.94 
+  MU           Micron Technology, Inc. 10270.40       Semiconductors 2026-12-15 743.26 2026-12-16 801.79  7.87 
+SMTC               Semtech Corporation   108.31       Semiconductors 2026-12-15 107.16 2026-12-16 115.51  7.79 
+
+=== 市值超过200亿的涨幅榜前20名股票 ===
+ 股票代码                公司名称                市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+  JBL                        Jabil Inc.   295.01           Electrical Equipment 2026-12-15 237.56 2026-12-16 287.42 20.99 
+ CIEN                 Ciena Corporation   396.08                 Communications 2026-12-15 245.79 2026-12-16 279.42 13.68 
+ ENTG                      Entegris Inc   231.11                 Semiconductors  2026-12-15 134.8 2026-12-16 151.25 12.20 
+    P                      Everpure Inc   405.42                     Technology 2026-12-15 108.29 2026-12-16 121.16 11.88 
+ SNDK               SanDisk Corporation  1047.36                     Technology  2026-12-15 82.25  2026-12-16 92.01 11.87 
+  STX   Seagate Technology Holdings PLC  1302.90                     Technology 2026-12-15 510.69 2026-12-16 567.56 11.14 
+ ALAB                 Astera Labs, Inc.   362.52                 Semiconductors  2026-12-15 187.8 2026-12-16 207.41 10.44 
+ NTRA                      Natera, Inc.   472.85                  Biotechnology 2026-12-15 297.44 2026-12-16 326.09  9.63 
+  AMD      Advanced Micro Devices, Inc.  7453.38                 Semiconductors 2026-12-15 415.79 2026-12-16 454.45  9.30 
+ NBIS                   Nebius Group NV   273.57                     Technology  2026-12-15 85.57   2026-12-16 93.4  9.15 
+  TER                    Teradyne, Inc.   371.09                 Semiconductors 2026-12-15 217.92 2026-12-16 237.69  9.07 
+ LSCC Lattice Semiconductor Corporation   242.49                 Semiconductors 2026-12-15 157.19  2026-12-16 170.5  8.47 
+ LRCX          Lam Research Corporation  2309.34                 Semiconductors 2026-12-15 171.27 2026-12-16 184.87  7.94 
+   MU           Micron Technology, Inc. 10270.40                 Semiconductors 2026-12-15 743.26 2026-12-16 801.79  7.87 
+   BE          Bloom Energy Corporation   567.72           Electrical Equipment 2026-12-15 178.16 2026-12-16 192.02  7.78 
+  VRT                Vertiv Holdings Co   895.27           Electrical Equipment 2026-12-15 168.22 2026-12-16 181.13  7.67 
+STMEF             STMicroelectronics NV   333.51                 Semiconductors   2026-12-15 40.6  2026-12-16 43.62  7.44 
+ ANET             Arista Networks, Inc.  2578.73                 Communications 2026-12-15 190.48 2026-12-16 204.11  7.16 
+ ILMN                      Illumina Inc   339.94 Life Sciences Tools & Services 2026-12-15 210.68 2026-12-16 224.83  6.72 
+ MRVL          Marvell Technology, Inc.  1397.66                 Semiconductors 2026-12-15 149.16 2026-12-16 159.15  6.70 
+
+=== 市值超过1000亿的涨跌榜前20名股票 ===
+ 股票代码               公司名称               市值(亿)                 板块                      昨天收盘               今天收盘        涨跌幅(%)
+ SNDK             SanDisk Corporation  1047.36                     Technology   2026-12-15 82.25   2026-12-16 92.01 11.87 
+  STX Seagate Technology Holdings PLC  1302.90                     Technology  2026-12-15 510.69  2026-12-16 567.56 11.14 
+  AMD    Advanced Micro Devices, Inc.  7453.38                 Semiconductors  2026-12-15 415.79  2026-12-16 454.45  9.30 
+ LRCX        Lam Research Corporation  2309.34                 Semiconductors  2026-12-15 171.27  2026-12-16 184.87  7.94 
+   MU         Micron Technology, Inc. 10270.40                 Semiconductors  2026-12-15 743.26  2026-12-16 801.79  7.87 
+ ANET           Arista Networks, Inc.  2578.73                 Communications  2026-12-15 190.48  2026-12-16 204.11  7.16 
+ MRVL        Marvell Technology, Inc.  1397.66                 Semiconductors  2026-12-15 149.16  2026-12-16 159.15  6.70 
+ KLAC                 KLA Corporation  1836.00                 Semiconductors  2026-12-15 132.71  2026-12-16 140.91  6.18 
+  TXN  Texas Instruments Incorporated  2496.97                 Semiconductors  2026-12-15 259.04  2026-12-16 273.26  5.49 
+  TMO   Thermo Fisher Scientific Inc.  2587.87 Life Sciences Tools & Services  2026-12-15 662.67  2026-12-16 698.45  5.40 
+  ADI            Analog Devices, Inc.  1637.43                 Semiconductors  2026-12-15 323.19  2026-12-16 339.24  4.97 
+  APH                   Amphenol Corp  1817.62           Electrical Equipment   2026-12-15 70.39   2026-12-16 73.61  4.57 
+ INTC                      Intel Corp  2851.50                 Semiconductors   2026-12-15 51.32   2026-12-16 53.65  4.54 
+  APP            AppLovin Corporation  1485.02                          Media  2026-12-15 432.54  2026-12-16 448.21  3.62 
+ NVDA              NVIDIA Corporation 29587.20                 Semiconductors  2026-12-15 119.22  2026-12-16 123.28  3.41 
+ASMLF                 ASML Holding NV  4573.89                 Semiconductors 2026-12-15 1278.64 2026-12-16 1319.76  3.22 
+  CAT                 Caterpillar Inc  2492.20                      Machinery   2026-12-15 528.5  2026-12-16 544.63  3.05 
+  ETN           Eaton Corporation PLC  1224.71           Electrical Equipment  2026-12-15 306.34  2026-12-16 315.24  2.91 
+ PLTR      Palantir Technologies Inc.  4408.42                     Technology  2026-12-15 177.96  2026-12-16 182.96  2.81 
+  TJX         The TJX Companies, Inc.  1529.83                         Retail  2026-12-15 136.29  2026-12-16 139.82  2.59 
