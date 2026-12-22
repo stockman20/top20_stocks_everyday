@@ -1,0 +1,138 @@
+
+=== 涨幅榜前20名股票 ===
+ 股票代码             公司名称             市值(亿)                板块                      昨天收盘            今天收盘        涨跌幅(%)
+ MTEK               Maris Tech Ltd  0.24             Electrical Equipment 2026-12-18 0.11  2026-12-21 1.95 1672.73
+ DOGZ   Dogness International Corp  0.08 Textiles, Apparel & Luxury Goods 2026-12-18 0.45  2026-12-21 0.96  111.15
+KPTIQ Karyopharm Therapeutics Inc.  0.00                    Biotechnology  2026-12-18 0.0   2026-12-21 0.0  100.00
+ CSBR       Champions Oncology Inc  0.96   Life Sciences Tools & Services 2026-12-18 6.75  2026-12-21 13.1   94.07
+ DGNX              Diginex Limited  0.48                       Technology  2026-12-18 5.7  2026-12-21 9.53   67.19
+ VRAX      Virax Biolabs Group Ltd  0.00                    Biotechnology 2026-12-18 0.34  2026-12-21 0.55   62.24
+ AMOD     Alpha Modus Holdings Inc  0.06                       Technology 2026-12-18 0.06  2026-12-21 0.09   55.17
+ MODD          Modular Medical Inc  0.11                      Health Care 2026-12-18 0.73  2026-12-21 1.12   53.42
+  DPU                   Nexpu Ltd.  0.30               Financial Services 2026-12-18 19.0 2026-12-21 29.01   52.69
+ CSAI          Cloudastructure Inc  0.03                       Technology  2026-12-18 1.0  2026-12-21 1.49   49.15
+ EUDA     EUDA Health Holdings Ltd  0.17                      Health Care 2026-12-18 3.91  2026-12-21 5.74   46.68
+  XRX          Xerox Holdings Corp  1.03                       Technology 2026-12-18 0.75  2026-12-21 1.07   42.67
+ ATPC               Agape ATP Corp  0.02                      Health Care 2026-12-18 1.21  2026-12-21 1.72   42.15
+ DRCT  Direct Digital Holdings Inc  0.00                            Media 2026-12-18 0.04  2026-12-21 0.06   40.91
+ KITT      Nauticus Robotics, Inc.  0.03                        Machinery 2026-12-18 0.71   2026-12-21 1.0   40.45
+ OXBR Oxbridge Re Holdings Limited  0.05                        Insurance  2026-12-18 0.4  2026-12-21 0.55   37.47
+ GOVX              GeoVax Labs Inc  0.02                    Biotechnology  2026-12-18 2.1  2026-12-21 2.85   35.71
+ CREG            Smart Powerr Corp  0.00   Commercial Services & Supplies  2026-12-18 0.0   2026-12-21 0.0   35.48
+ INVZ     Innoviz Technologies Ltd  0.39             Electrical Equipment 2026-12-18 1.91  2026-12-21 2.59   35.25
+ CURX  Curanex Pharmaceuticals Inc  0.09                  Pharmaceuticals 2026-12-18 3.82  2026-12-21 5.15   34.82
+
+=== 市值超过20亿的涨幅榜前20名股票 ===
+ 股票代码                        公司名称                        市值(亿)            板块                 昨天收盘              今天收盘       涨跌幅(%)
+ ASTS                              AST SpaceMobile, Inc. 128.07     Telecommunication  2026-12-18 28.12  2026-12-21 32.83 16.75 
+ RIVN                            Rivian Automotive, Inc. 202.88           Automobiles  2026-12-18 12.57  2026-12-21 13.86 10.26 
+ ONDS                                          Ondas Inc  30.46        Communications   2026-12-18 4.68   2026-12-21 5.15 10.04 
+ VVVV                                 vVARDIS Holding AG  29.82           Health Care  2026-12-18 16.34   2026-12-21 17.9  9.55 
+ PBLS                            Parabilis Medicines Inc  48.51         Biotechnology  2026-12-18 35.41  2026-12-21 38.73  9.38 
+ SDGR                                    Schrodinger Inc  20.06           Health Care  2026-12-18 24.43  2026-12-21 26.72  9.37 
+   XE                                       X-Energy Inc  39.59  Electrical Equipment   2026-12-18 9.51  2026-12-21 10.39  9.25 
+ NOVT                                       Novanta Inc.  54.15  Electrical Equipment 2026-12-18 131.16 2026-12-21 143.16  9.15 
+ CSGP                                 CoStar Group, Inc. 133.29           Real Estate  2026-12-18 30.46  2026-12-21 33.13  8.77 
+  CAR                            Avis Budget Group, Inc.  52.46           Road & Rail 2026-12-18 136.51 2026-12-21 148.46  8.75 
+ RBLX                                 Roblox Corporation 558.83                 Media  2026-12-18 71.85  2026-12-21 78.08  8.67 
+    U                                Unity Software Inc. 221.65            Technology  2026-12-18 49.94  2026-12-21 54.13  8.39 
+   PS                                Pershing Square Inc 150.24    Financial Services  2026-12-18 34.72  2026-12-21 37.56  8.18 
+ PRAX                   Praxis Precision Medicines, Inc.  94.93         Biotechnology 2026-12-18 314.19 2026-12-21 339.62  8.09 
+ CALX                                        Calix, Inc.  22.28        Communications  2026-12-18 33.39  2026-12-21 36.05  7.97 
+ KRMN                                Karman Holdings Inc  55.00   Aerospace & Defense  2026-12-18 38.44   2026-12-21 41.5  7.96 
+   GM                             General Motors Company 771.26           Automobiles   2026-12-18 85.1  2026-12-21 91.43  7.44 
+  GTX                                Garrett Motion Inc.  42.09       Auto Components  2026-12-18 21.29   2026-12-21 22.8  7.09 
+MGDDF Compagnie Generale des Etablissements Michelin SCA 207.57       Auto Components  2026-12-18 32.97   2026-12-21 35.3  7.07 
+   PL                                    Planet Labs PBC  51.91 Professional Services  2026-12-18 13.23  2026-12-21 14.14  6.88 
+
+=== 市值超过50亿的涨幅榜前20名股票 ===
+ 股票代码                        公司名称                         市值(亿)            板块                 昨天收盘              今天收盘       涨跌幅(%)
+ ASTS                              AST SpaceMobile, Inc.  128.07     Telecommunication  2026-12-18 28.12  2026-12-21 32.83 16.75 
+ RIVN                            Rivian Automotive, Inc.  202.88           Automobiles  2026-12-18 12.57  2026-12-21 13.86 10.26 
+ NOVT                                       Novanta Inc.   54.15  Electrical Equipment 2026-12-18 131.16 2026-12-21 143.16  9.15 
+ CSGP                                 CoStar Group, Inc.  133.29           Real Estate  2026-12-18 30.46  2026-12-21 33.13  8.77 
+  CAR                            Avis Budget Group, Inc.   52.46           Road & Rail 2026-12-18 136.51 2026-12-21 148.46  8.75 
+ RBLX                                 Roblox Corporation  558.83                 Media  2026-12-18 71.85  2026-12-21 78.08  8.67 
+    U                                Unity Software Inc.  221.65            Technology  2026-12-18 49.94  2026-12-21 54.13  8.39 
+   PS                                Pershing Square Inc  150.24    Financial Services  2026-12-18 34.72  2026-12-21 37.56  8.18 
+ PRAX                   Praxis Precision Medicines, Inc.   94.93         Biotechnology 2026-12-18 314.19 2026-12-21 339.62  8.09 
+ KRMN                                Karman Holdings Inc   55.00   Aerospace & Defense  2026-12-18 38.44   2026-12-21 41.5  7.96 
+   GM                             General Motors Company  771.26           Automobiles   2026-12-18 85.1  2026-12-21 91.43  7.44 
+MGDDF Compagnie Generale des Etablissements Michelin SCA  207.57       Auto Components  2026-12-18 32.97   2026-12-21 35.3  7.07 
+   PL                                    Planet Labs PBC   51.91 Professional Services  2026-12-18 13.23  2026-12-21 14.14  6.88 
+   LB                             LandBridge Corporation   62.57           Real Estate  2026-12-18 76.14  2026-12-21 81.25  6.71 
+  VST                                       Vistra Corp.  474.68             Utilities 2026-12-18 139.86  2026-12-21 148.9  6.46 
+ MRCY                                Mercury Systems Inc   56.59   Aerospace & Defense  2026-12-18 87.33  2026-12-21 92.89  6.37 
+  AGX                                        Argan, Inc.   52.59          Construction 2026-12-18 357.69 2026-12-21 380.25  6.31 
+ RBRK                                       Rubrik, Inc.  291.64            Technology 2026-12-18 131.25  2026-12-21 139.4  6.21 
+  NET                                   Cloudflare, Inc. 1416.55            Technology 2026-12-18 374.83  2026-12-21 398.0  6.18 
+LRLCF                                         L'Oreal SA 2402.59     Consumer products 2026-12-18 470.44 2026-12-21 497.92  5.84 
+
+=== 市值超过100亿的涨幅榜前20名股票 ===
+ 股票代码                        公司名称                         市值(亿)                板块                      昨天收盘              今天收盘       涨跌幅(%)
+ ASTS                              AST SpaceMobile, Inc.  128.07              Telecommunication  2026-12-18 28.12  2026-12-21 32.83 16.75 
+ RIVN                            Rivian Automotive, Inc.  202.88                    Automobiles  2026-12-18 12.57  2026-12-21 13.86 10.26 
+ CSGP                                 CoStar Group, Inc.  133.29                    Real Estate  2026-12-18 30.46  2026-12-21 33.13  8.77 
+ RBLX                                 Roblox Corporation  558.83                          Media  2026-12-18 71.85  2026-12-21 78.08  8.67 
+    U                                Unity Software Inc.  221.65                     Technology  2026-12-18 49.94  2026-12-21 54.13  8.39 
+   PS                                Pershing Square Inc  150.24             Financial Services  2026-12-18 34.72  2026-12-21 37.56  8.18 
+   GM                             General Motors Company  771.26                    Automobiles   2026-12-18 85.1  2026-12-21 91.43  7.44 
+MGDDF Compagnie Generale des Etablissements Michelin SCA  207.57                Auto Components  2026-12-18 32.97   2026-12-21 35.3  7.07 
+  VST                                       Vistra Corp.  474.68                      Utilities 2026-12-18 139.86  2026-12-21 148.9  6.46 
+ RBRK                                       Rubrik, Inc.  291.64                     Technology 2026-12-18 131.25  2026-12-21 139.4  6.21 
+  NET                                   Cloudflare, Inc. 1416.55                     Technology 2026-12-18 374.83  2026-12-21 398.0  6.18 
+LRLCF                                         L'Oreal SA 2402.59              Consumer products 2026-12-18 470.44 2026-12-21 497.92  5.84 
+    F                                      Ford Motor Co  499.15                    Automobiles  2026-12-18 11.86   2026-12-21 12.5  5.40 
+ RDDT                                       Reddit, Inc.  219.05                          Media 2026-12-18 107.84 2026-12-21 113.44  5.19 
+  TEM                                    Tempus AI, Inc.  140.14 Life Sciences Tools & Services  2026-12-18 67.71  2026-12-21 71.22  5.18 
+ SAIL                                    SailPoint, Inc.  165.29                     Technology  2026-12-18 27.39  2026-12-21 28.73  4.89 
+ FOXA                                           Fox Corp  389.58                          Media  2026-12-18 68.42  2026-12-21 71.76  4.88 
+  FOX                                           Fox Corp  389.58                          Media  2026-12-18 61.15  2026-12-21 64.13  4.87 
+THLEF                                          Thales SA  552.30            Aerospace & Defense  2026-12-18 286.1  2026-12-21 300.0  4.86 
+ SHOP                                       Shopify Inc. 2234.79                     Technology 2026-12-18 165.71 2026-12-21 173.65  4.79 
+
+=== 市值超过200亿的涨幅榜前20名股票 ===
+ 股票代码                        公司名称                         市值(亿)           板块                昨天收盘              今天收盘       涨跌幅(%)
+ RIVN                            Rivian Automotive, Inc.  202.88         Automobiles  2026-12-18 12.57  2026-12-21 13.86 10.26 
+ RBLX                                 Roblox Corporation  558.83               Media  2026-12-18 71.85  2026-12-21 78.08  8.67 
+    U                                Unity Software Inc.  221.65          Technology  2026-12-18 49.94  2026-12-21 54.13  8.39 
+   GM                             General Motors Company  771.26         Automobiles   2026-12-18 85.1  2026-12-21 91.43  7.44 
+MGDDF Compagnie Generale des Etablissements Michelin SCA  207.57     Auto Components  2026-12-18 32.97   2026-12-21 35.3  7.07 
+  VST                                       Vistra Corp.  474.68           Utilities 2026-12-18 139.86  2026-12-21 148.9  6.46 
+ RBRK                                       Rubrik, Inc.  291.64          Technology 2026-12-18 131.25  2026-12-21 139.4  6.21 
+  NET                                   Cloudflare, Inc. 1416.55          Technology 2026-12-18 374.83  2026-12-21 398.0  6.18 
+LRLCF                                         L'Oreal SA 2402.59   Consumer products 2026-12-18 470.44 2026-12-21 497.92  5.84 
+    F                                      Ford Motor Co  499.15         Automobiles  2026-12-18 11.86   2026-12-21 12.5  5.40 
+ RDDT                                       Reddit, Inc.  219.05               Media 2026-12-18 107.84 2026-12-21 113.44  5.19 
+ FOXA                                           Fox Corp  389.58               Media  2026-12-18 68.42  2026-12-21 71.76  4.88 
+  FOX                                           Fox Corp  389.58               Media  2026-12-18 61.15  2026-12-21 64.13  4.87 
+THLEF                                          Thales SA  552.30 Aerospace & Defense  2026-12-18 286.1  2026-12-21 300.0  4.86 
+ SHOP                                       Shopify Inc. 2234.79          Technology 2026-12-18 165.71 2026-12-21 173.65  4.79 
+  HPQ                                             HP Inc  275.40          Technology  2026-12-18 29.85  2026-12-21 31.09  4.15 
+ELCPF                                           EDP S.A.  205.49           Utilities   2026-12-18 5.22   2026-12-21 5.43  4.02 
+ ARXS                                        Arxis, Inc.  247.58 Aerospace & Defense  2026-12-18 55.28  2026-12-21 57.48  3.98 
+EADSF                                          Airbus SE 1578.85 Aerospace & Defense 2026-12-18 211.87  2026-12-21 220.0  3.84 
+ NTRA                                       Natera, Inc.  471.35       Biotechnology 2026-12-18 313.08 2026-12-21 325.06  3.83 
+
+=== 市值超过1000亿的涨跌榜前20名股票 ===
+ 股票代码              公司名称              市值(亿)                 板块                      昨天收盘              今天收盘       涨跌幅(%)
+  NET              Cloudflare, Inc.  1416.55                     Technology 2026-12-18 374.83  2026-12-21 398.0  6.18 
+LRLCF                    L'Oreal SA  2402.59              Consumer products 2026-12-18 470.44 2026-12-21 497.92  5.84 
+ SHOP                  Shopify Inc.  2234.79                     Technology 2026-12-18 165.71 2026-12-21 173.65  4.79 
+EADSF                     Airbus SE  1578.85            Aerospace & Defense 2026-12-18 211.87  2026-12-21 220.0  3.84 
+BNPQF                BNP Paribas SA  1019.48                        Banking  2026-12-18 97.46  2026-12-21 100.8  3.43 
+   BA                     Boeing Co  1277.27            Aerospace & Defense 2026-12-18 156.34 2026-12-21 161.18  3.10 
+SAFRF                     Safran SA  1293.21            Aerospace & Defense 2026-12-18 331.78 2026-12-21 341.94  3.06 
+ ISRG      Intuitive Surgical, Inc.  1490.22                    Health Care 2026-12-18 417.49  2026-12-21 429.9  2.97 
+   GE      General Electric Company  3608.67            Aerospace & Defense 2026-12-18 339.44 2026-12-21 349.22  2.88 
+ FTNT                 Fortinet, Inc  1433.64                     Technology 2026-12-18 189.82 2026-12-21 195.13  2.80 
+GOOGL                 Alphabet Inc. 35672.27                          Media 2026-12-18 282.49 2026-12-21 290.16  2.72 
+ GOOG                 Alphabet Inc. 35672.27                          Media 2026-12-18 278.61 2026-12-21 285.87  2.61 
+ NFLX                 Netflix, Inc.  2589.86                          Media  2026-12-18 61.53  2026-12-21 63.07  2.50 
+ AVGO                  Broadcom Inc 19125.86                 Semiconductors 2026-12-18 390.33 2026-12-21 399.79  2.42 
+BABAF Alibaba Group Holding Limited  2069.73                         Retail   2026-12-18 10.4  2026-12-21 10.65  2.40 
+SNYNF                     Sanofi SA  1162.76                Pharmaceuticals 2026-12-18 102.55  2026-12-21 105.0  2.39 
+  DHR           Danaher Corporation  1677.92 Life Sciences Tools & Services 2026-12-18 233.17  2026-12-21 238.5  2.29 
+ TMUS               T-Mobile US Inc  1785.40              Telecommunication 2026-12-18 164.96 2026-12-21 168.55  2.18 
+ SPOT       Spotify Technology S.A.  1258.23                          Media 2026-12-18 598.79 2026-12-21 611.14  2.06 
+ IBKR Interactive Brokers Group Inc  1414.70             Financial Services  2026-12-18 81.37  2026-12-21 83.03  2.04 

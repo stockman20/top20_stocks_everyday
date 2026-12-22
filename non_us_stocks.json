@@ -64402,5 +64402,119 @@
     "name": "Energy Transition Minerals Ltd",
     "country": "AU",
     "added_date": "2026-12-18 01:48:35"
+  },
+  "VINC": {
+    "exchange": "OTC MARKETS",
+    "name": "Vincerx Pharma Inc",
+    "country": "US",
+    "added_date": "2026-12-22 02:51:33"
+  },
+  "AREB": {
+    "exchange": "OTC MARKETS",
+    "name": "American Rebel Holdings Inc",
+    "country": "US",
+    "added_date": "2026-12-22 02:51:33"
+  },
+  "ISRLF": {
+    "exchange": "OTC MARKETS",
+    "name": "Israel Acquisitions Corp",
+    "country": "US",
+    "added_date": "2026-12-22 02:51:36"
+  },
+  "BKYI": {
+    "exchange": "OTC MARKETS",
+    "name": "BIO-Key International Inc",
+    "country": "US",
+    "added_date": "2026-12-22 02:53:07"
+  },
+  "PEVM": {
+    "exchange": "OTC MARKETS",
+    "name": "Phoenix Motor Inc",
+    "country": "US",
+    "added_date": "2026-12-22 02:53:08"
+  },
+  "ZSPC": {
+    "exchange": "OTC MARKETS",
+    "name": "zSpace, Inc.",
+    "country": "US",
+    "added_date": "2026-12-22 02:53:10"
+  },
+  "TAIT": {
+    "exchange": "OTC MARKETS",
+    "name": "Taitron Components Inc",
+    "country": "US",
+    "added_date": "2026-12-22 02:53:12"
+  },
+  "DTCKF": {
+    "exchange": "OTC MARKETS",
+    "name": "Davis Commodities Ltd",
+    "country": "SG",
+    "added_date": "2026-12-22 02:54:33"
+  },
+  "PRPH": {
+    "exchange": "OTC MARKETS",
+    "name": "Prophase Labs Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:15:04"
+  },
+  "PTIX": {
+    "exchange": "OTC MARKETS",
+    "name": "Protagenic Therapeutics Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:19:01"
+  },
+  "ALUR": {
+    "exchange": "OTC MARKETS",
+    "name": "Allurion Technologies Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:28:54"
+  },
+  "RHEP": {
+    "exchange": "OTC MARKETS",
+    "name": "Regional Health Properties Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:33:42"
+  },
+  "FOXO": {
+    "exchange": "OTC MARKETS",
+    "name": "Foxo Technologies Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:33:46"
+  },
+  "CCCUF": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Critical Copper Mining Corp.",
+    "country": "CA",
+    "added_date": "2026-12-22 03:34:58"
+  },
+  "ADNH": {
+    "exchange": "OTC MARKETS",
+    "name": "Advent Technologies Holdings Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:38:33"
+  },
+  "CASIF": {
+    "exchange": "OTC MARKETS",
+    "name": "CASI Pharmaceuticals, Inc.",
+    "country": "CN",
+    "added_date": "2026-12-22 03:40:58"
+  },
+  "SBDS": {
+    "exchange": "OTC MARKETS",
+    "name": "Solo Brands Inc",
+    "country": "US",
+    "added_date": "2026-12-22 03:45:42"
+  },
+  "ZOMDF": {
+    "exchange": "OTC MARKETS",
+    "name": "Zomedica Corp",
+    "country": "US",
+    "added_date": "2026-12-22 04:10:33"
+  },
+  "SGMOQ": {
+    "exchange": "OTC MARKETS",
+    "name": "Sangamo Therapeutics, Inc.",
+    "country": "US",
+    "added_date": "2026-12-22 04:16:42"
   }
 }
