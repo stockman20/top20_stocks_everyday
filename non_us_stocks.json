@@ -64522,5 +64522,23 @@
     "name": "Central Energy Partners LP (Delware)",
     "country": "US",
     "added_date": "2026-12-24 02:18:30"
+  },
+  "BEP": {
+    "exchange": "TORONTO STOCK EXCHANGE",
+    "name": "Brookfield Renewable Partners LP",
+    "country": "BM",
+    "added_date": "2026-12-25 01:57:06"
+  },
+  "OTRKQ": {
+    "exchange": "OTC MARKETS",
+    "name": "Ontrak Inc",
+    "country": "US",
+    "added_date": "2026-12-25 02:36:39"
+  },
+  "GTIJF": {
+    "exchange": "OTC MARKETS",
+    "name": "Graphjet Technology",
+    "country": "MY",
+    "added_date": "2026-12-25 03:05:59"
   }
 }
