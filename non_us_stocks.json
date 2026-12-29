@@ -64540,5 +64540,119 @@
     "name": "Graphjet Technology",
     "country": "MY",
     "added_date": "2026-12-25 03:05:59"
+  },
+  "ADSNF": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Adisyn Ltd",
+    "country": "AU",
+    "added_date": "2026-12-29 04:18:29"
+  },
+  "BPCFF": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Precision Peptide Company Inc",
+    "country": "CA",
+    "added_date": "2026-12-29 04:18:33"
+  },
+  "LEGYF": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Legacy Gold Mines Ltd",
+    "country": "CA",
+    "added_date": "2026-12-29 04:18:33"
+  },
+  "HYPRQ": {
+    "exchange": "OSLO BORS ASA",
+    "name": "Hydrogenpro ASA",
+    "country": "NO",
+    "added_date": "2026-12-29 04:19:57"
+  },
+  "NRSAQ": {
+    "exchange": "OSLO BORS ASA",
+    "name": "Norse Atlantic ASA",
+    "country": "NO",
+    "added_date": "2026-12-29 04:20:01"
+  },
+  "VHLUD": {
+    "exchange": "ASX - ALL MARKETS",
+    "name": "Vitasora Health Ltd",
+    "country": "AU",
+    "added_date": "2026-12-29 04:22:49"
+  },
+  "SUNI": {
+    "exchange": "OTC MARKETS",
+    "name": "SUN",
+    "country": "US",
+    "added_date": "2026-12-29 04:22:55"
+  },
+  "KMHYF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "Komehyo Holdings Co.,Ltd.",
+    "country": "JP",
+    "added_date": "2026-12-29 04:24:18"
+  },
+  "FLLLD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Ultra Brands Ltd",
+    "country": "CA",
+    "added_date": "2026-12-29 04:25:45"
+  },
+  "BRKCD": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Arizona Standard Copper Inc.",
+    "country": "CA",
+    "added_date": "2026-12-29 04:25:48"
+  },
+  "ITEGF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "Integral Group Corporation",
+    "country": "JP",
+    "added_date": "2026-12-29 04:25:48"
+  },
+  "TAPHF": {
+    "exchange": "LONDON STOCK EXCHANGE",
+    "name": "Tapir Holdings Ltd",
+    "country": "VG",
+    "added_date": "2026-12-29 04:27:17"
+  },
+  "MXTLD": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Metalex Ventures Ltd.",
+    "country": "CA",
+    "added_date": "2026-12-29 04:28:43"
+  },
+  "MUSLD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Promino Nutritional Sciences Inc.",
+    "country": "CA",
+    "added_date": "2026-12-29 04:28:46"
+  },
+  "MALDD": {
+    "exchange": "HONG KONG EXCHANGES AND CLEARING LTD",
+    "name": "Macau Legend Development Limited",
+    "country": "MO",
+    "added_date": "2026-12-29 04:30:08"
+  },
+  "TYKIF": {
+    "exchange": "TOKYO STOCK EXCHANGE-TOKYO PRO MARKET",
+    "name": "artience Co Ltd",
+    "country": "JP",
+    "added_date": "2026-12-29 04:30:09"
+  },
+  "LYRA": {
+    "exchange": "OTC MARKETS",
+    "name": "Lyra Therapeutics Inc",
+    "country": "US",
+    "added_date": "2026-12-29 04:30:10"
+  },
+  "BROGF": {
+    "exchange": "OTC MARKETS",
+    "name": "Brooge Energy Limited",
+    "country": "AE",
+    "added_date": "2026-12-29 04:30:12"
+  },
+  "TPROF": {
+    "exchange": "AIM ITALIA - MERCATO ALTERNATIVO DEL CAPITALE",
+    "name": "Technoprobe S.p.A.",
+    "country": "IT",
+    "added_date": "2026-12-29 04:30:16"
   }
 }
