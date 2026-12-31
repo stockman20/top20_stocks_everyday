@@ -64660,5 +64660,17 @@
     "name": "Radiant Strategies Corp",
     "country": "MY",
     "added_date": "2026-12-30 03:15:19"
+  },
+  "AGRNF": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Agrion International Limited",
+    "country": "CA",
+    "added_date": "2026-12-31 02:53:17"
+  },
+  "EUMND": {
+    "exchange": "TSX VENTURE EXCHANGE - NEX",
+    "name": "Euro Manganese Inc",
+    "country": "CA",
+    "added_date": "2026-12-31 03:11:34"
   }
 }
