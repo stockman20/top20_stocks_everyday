@@ -64672,5 +64672,11 @@
     "name": "Euro Manganese Inc",
     "country": "CA",
     "added_date": "2026-12-31 03:11:34"
+  },
+  "SPARD": {
+    "exchange": "CANADIAN NATIONAL STOCK EXCHANGE",
+    "name": "Spark Energy Minerals Inc",
+    "country": "CA",
+    "added_date": "2027-01-01 03:45:53"
   }
 }
